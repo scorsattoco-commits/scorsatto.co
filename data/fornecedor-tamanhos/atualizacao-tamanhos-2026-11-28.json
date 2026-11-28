@@ -1,0 +1,162 @@
+{
+  "generatedAt": "2026-11-28T18:19:40Z",
+  "apply": true,
+  "checked": 372,
+  "changed": 9,
+  "succeeded": 372,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "scp-15224",
+      "name": "Camisa Social - Branco",
+      "url": "https://www.catalogopoa.com.br/camisa-social-oxford-rl-branco-302902134",
+      "oldSizes": [
+        "XXG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17410",
+      "name": "Camiseta SUPIMA RL - Azul marinho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-azul-marinho-supimarl000012",
+      "oldSizes": [
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17329",
+      "name": "Gola Polo Premium XE - Branco",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-branco-golapoloxebranco363839",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17331",
+      "name": "Gola Polo Premium XE - Cinza-claro",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-cinza-clar-golapoloxecinz8760",
+      "oldSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17332",
+      "name": "Gola Polo Premium XE - Marrom",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-marrom-golapoloxemarrom2987298",
+      "oldSizes": [
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "M",
+        "G",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17324",
+      "name": "Gola Polo Premium XE - Preto",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-preto-golapoloxepret001",
+      "oldSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17326",
+      "name": "Gola Polo Premium XE - Vinho",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-vinho-golapoloxinhoxe011",
+      "oldSizes": [
+        "P",
+        "GG"
+      ],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17532",
+      "name": "Camiseta SUPIMA - Preto",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-preto-supimaxe00044",
+      "oldSizes": [
+        "P",
+        "GG"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17507",
+      "name": "Bermuda Tactel Poliamida - Marrom",
+      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-marrom-bermtacpolirl00005",
+      "oldSizes": [
+        "M",
+        "GG"
+      ],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
