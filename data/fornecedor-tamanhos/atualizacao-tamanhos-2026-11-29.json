@@ -1,0 +1,239 @@
+{
+  "generatedAt": "2026-11-29T18:48:26Z",
+  "apply": true,
+  "checked": 372,
+  "changed": 14,
+  "succeeded": 372,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "scp-15821",
+      "name": "Camiseta Supima - Branco",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-branco-supimaxe0008",
+      "oldSizes": [
+        "P"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "scp-15834",
+      "name": "Camiseta Supima - Marrom",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-marrom-supimaxe00016",
+      "oldSizes": [
+        "P"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "scp-16113",
+      "name": "Sueter Meio Ziper - Cinza",
+      "url": "https://www.catalogopoa.com.br/sueter-xe-meio-ziper-c-sueterziperxe0005",
+      "oldSizes": [
+        "P",
+        "G",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "scp-16612",
+      "name": "Camiseta Pima Jersey - Bege",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-lct-be-jerseylct00010",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "scp-16613",
+      "name": "Camiseta Pima Jersey - Branco",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-lct-branco-jerseylct00011",
+      "oldSizes": [
+        "XXG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "scp-16616",
+      "name": "Camiseta Pima Jersey - Verde",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-lct-verde-jerseylct00014",
+      "oldSizes": [
+        "P",
+        "XXG"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17418",
+      "name": "Camiseta SUPIMA LCT - Vermelho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-vermelho-supimalct000",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17346",
+      "name": "Camisa Social XE OXFORD - Branco",
+      "url": "https://www.catalogopoa.com.br/camisa-social-xe-oxford-branco-camisasocialxe00028",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "G",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17417",
+      "name": "Camiseta SUPIMA LCT - Preto",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-preto-supimalct0004",
+      "oldSizes": [
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16952",
+      "name": "Tactel Importado Arm Elastano - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/tactel-importado-arm-elastano-azul-marinho-tactelarm03",
+      "oldSizes": [
+        "GG"
+      ],
+      "newSizes": [
+        "G",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16958",
+      "name": "Calça Sarja XE - Chumbo",
+      "url": "https://www.catalogopoa.com.br/calca-sarja-xe-chumbo-calcasarjaxe00010",
+      "oldSizes": [
+        "40"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17503",
+      "name": "Bermuda Tactel Poliamida - Bege",
+      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-bege-bermtacpolirl00002",
+      "oldSizes": [
+        "M",
+        "G"
+      ],
+      "newSizes": [
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17527",
+      "name": "Camiseta SUPIMA - Branco",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-branco-supimaxe00039",
+      "oldSizes": [
+        "P",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17528",
+      "name": "Camiseta SUPIMA - Azul bebe",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-azul-bebe-supimaxe00040",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
