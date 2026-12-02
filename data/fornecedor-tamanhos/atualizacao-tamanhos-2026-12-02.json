@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-12-02T08:08:22Z",
+  "apply": true,
+  "checked": 372,
+  "changed": 4,
+  "succeeded": 372,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "scp-16281",
+      "name": "Gola Polo Premium - Azul",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-azu-15533274595",
+      "oldSizes": [],
+      "newSizes": [
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "scp-16284",
+      "name": "Gola Polo Premium - Off White",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-off-white-15533274598",
+      "oldSizes": [
+        "P"
+      ],
+      "newSizes": [
+        "P",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17418",
+      "name": "Camiseta SUPIMA LCT - Vermelho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-vermelho-supimalct000",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16712",
+      "name": "Gola Polo Premium XE 381196 - Marrom-escuro",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-marrom-escuro-381194",
+      "oldSizes": [],
+      "newSizes": [
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
