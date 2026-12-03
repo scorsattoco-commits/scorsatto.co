@@ -1,0 +1,169 @@
+{
+  "generatedAt": "2026-12-03T12:46:07Z",
+  "apply": true,
+  "checked": 372,
+  "changed": 10,
+  "succeeded": 372,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "scp-16614",
+      "name": "Camiseta Pima Jersey - Cinza",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-lct-cinza-jerseylct00012",
+      "oldSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "scp-16628",
+      "name": "Camiseta Pima Jersey - Bege",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-rl-bege-jerseyrl0002",
+      "oldSizes": [
+        "P",
+        "XXG"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "scp-16594",
+      "name": "Camisa Social Oxford - Cinza",
+      "url": "https://www.catalogopoa.com.br/camisa-social-oxford-rl-cinza-302902138",
+      "oldSizes": [],
+      "newSizes": [
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17413",
+      "name": "Camiseta SUPIMA RL - Preto",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-pre-supimarl000015",
+      "oldSizes": [
+        "G",
+        "XXG"
+      ],
+      "newSizes": [
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17346",
+      "name": "Camisa Social XE OXFORD - Branco",
+      "url": "https://www.catalogopoa.com.br/camisa-social-xe-oxford-branco-camisasocialxe00028",
+      "oldSizes": [
+        "G",
+        "XXG"
+      ],
+      "newSizes": [
+        "M",
+        "G",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16627",
+      "name": "Camiseta PIMA JERSEY RL - Vermelho escuro",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-rl-vermelho-escur-jerseyrl0001",
+      "oldSizes": [
+        "XXG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17474",
+      "name": "Mauricinho Sarja Elastano - Azul-bebê",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-lct-elastano-azul-bebe-mausarjalct0006",
+      "oldSizes": [
+        "P",
+        "M"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17472",
+      "name": "Mauricinho Sarja Elastano - Azul-marinho",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-lct-elastano-azul-marinh-mausarjalct0004",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17529",
+      "name": "Camiseta SUPIMA - Verde",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-verde-supimaxe00041",
+      "oldSizes": [
+        "P",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17505",
+      "name": "Bermuda Tactel Poliamida - Verde",
+      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-verde-bermtacpolirl00003",
+      "oldSizes": [
+        "M",
+        "G"
+      ],
+      "newSizes": [
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
