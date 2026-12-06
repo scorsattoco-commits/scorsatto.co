@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-12-06T18:48:46Z",
+  "apply": true,
+  "checked": 372,
+  "changed": 2,
+  "succeeded": 372,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "team-17417",
+      "name": "Camiseta SUPIMA LCT - Preto",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-preto-supimalct0004",
+      "oldSizes": [
+        "GG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17412",
+      "name": "Camiseta SUPIMA RL - Branco",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-branco-supimarl000014",
+      "oldSizes": [
+        "P",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
