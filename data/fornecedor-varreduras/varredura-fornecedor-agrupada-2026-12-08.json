@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T00:25:32Z",
+  "generatedAt": "2026-12-08T22:18:29Z",
   "source": "/home/runner/work/scorsatto.co/scorsatto.co/data/fornecedor-varreduras/varredura-fornecedor-2026-12-08.json",
   "groupCount": 68,
   "highConfidenceGroupCount": 22,
   "groupedProductCount": 564,
-  "individualCount": 28,
+  "individualCount": 27,
   "newFamilyCount": 16,
   "existingFamilyVariationCount": 6,
   "reviewGroupCount": 46,
@@ -1119,7 +1119,7 @@
           ],
           "retailPrice": "120,00",
           "wholesalePrice": "55,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+          "categoryUrl": "https://www.catalogopoa.com.br/camisetas/texturizada",
           "brandLabel": "Tommy Hilfiger",
           "collection": "camisetas",
           "detectedColor": "Azul",
@@ -2932,7 +2932,6 @@
         "Azul Marinho",
         "Bege",
         "Branco",
-        "Cor sob consulta",
         "Marrom",
         "Preto",
         "Verde",
@@ -2946,7 +2945,7 @@
         "P",
         "XXG"
       ],
-      "count": 19,
+      "count": 17,
       "products": [
         {
           "supplierProductId": "15672",
@@ -3249,35 +3248,6 @@
           "groupKey": "hugo boss|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "14850",
-          "title": "Gola Polo Premium HB - Amarelo - polohb0002",
-          "url": "https://www.catalogopoa.com.br/gola-polo-premium-hb-amarelo-polohb0002",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/gola-polo-hb/img-1823-1.JPEG",
-          "sizes": [
-            "G"
-          ],
-          "retailPrice": "140,00",
-          "wholesalePrice": "68,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-          "brandLabel": "Hugo Boss",
-          "collection": "gola-polo",
-          "detectedColor": "Cor sob consulta",
-          "baseName": "Gola Polo Premium",
-          "fingerprint": {
-            "marca": "hugo boss",
-            "categoria": "gola polo",
-            "modelo": "gola polo premium",
-            "malhaTecido": "premium",
-            "estampa": "nao-declarado",
-            "gola": "gola polo",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "hugo boss|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
           "supplierProductId": "16174",
           "title": "Gola Polo Premium HB - Marrom - polohb00031",
           "url": "https://www.catalogopoa.com.br/gola-polo-premium-hb-marrom-polohb00031",
@@ -3457,35 +3427,6 @@
           "groupKey": "hugo boss|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "17702",
-          "title": "Gola Polo Premium HB - Vermelho - golapolohb000001",
-          "url": "https://www.catalogopoa.com.br/gola-polo-premium-hb-vermelho-golapolohb000001",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/gola-polo-hb/whatsapp-image-2026-02-02-at-160123-2.jpeg",
-          "sizes": [
-            "M"
-          ],
-          "retailPrice": "140,00",
-          "wholesalePrice": "68,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-          "brandLabel": "Hugo Boss",
-          "collection": "gola-polo",
-          "detectedColor": "Vermelho",
-          "baseName": "Gola Polo Premium",
-          "fingerprint": {
-            "marca": "hugo boss",
-            "categoria": "gola polo",
-            "modelo": "gola polo premium",
-            "malhaTecido": "premium",
-            "estampa": "nao-declarado",
-            "gola": "gola polo",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "hugo boss|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
           "supplierProductId": "15598",
           "title": "Gola Polo Premium HB - Vinho - polohb00019",
           "url": "https://www.catalogopoa.com.br/gola-polo-premium-hb-vinh-polohb00019",
@@ -3558,7 +3499,7 @@
         "P",
         "XXG"
       ],
-      "count": 16,
+      "count": 21,
       "products": [
         {
           "supplierProductId": "15602",
@@ -3590,11 +3531,78 @@
           "groupKey": "lacoste|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "17341",
-          "title": "Gola Polo Premium Lct - Azul Marinho - 15533274528",
-          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-azul-marinho-15533274528",
+          "supplierProductId": "17861",
+          "title": "Gola Polo Premium Lct - Azul - 15533274531",
+          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-azul-15533274531",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153652.jpeg",
+          "sizes": [
+            "P",
+            "M",
+            "G",
+            "GG",
+            "XXG"
+          ],
+          "retailPrice": "140,00",
+          "wholesalePrice": "68,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+          "brandLabel": "Lacoste",
+          "collection": "gola-polo",
+          "detectedColor": "Azul",
+          "baseName": "Gola Polo Premium",
+          "fingerprint": {
+            "marca": "lacoste",
+            "categoria": "gola polo",
+            "modelo": "gola polo premium",
+            "malhaTecido": "premium",
+            "estampa": "nao-declarado",
+            "gola": "gola polo",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "lacoste|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
+          "supplierProductId": "17867",
+          "title": "Gola Polo Premium Lct - Azul Royal - 15533274536",
+          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-azul-royal-15533274536",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-12-08-at-161148-1.jpeg",
+          "sizes": [
+            "P",
+            "M",
+            "G",
+            "GG",
+            "XXG"
+          ],
+          "retailPrice": "140,00",
+          "wholesalePrice": "68,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+          "brandLabel": "Lacoste",
+          "collection": "gola-polo",
+          "detectedColor": "Azul",
+          "baseName": "Gola Polo Premium",
+          "fingerprint": {
+            "marca": "lacoste",
+            "categoria": "gola polo",
+            "modelo": "gola polo premium",
+            "malhaTecido": "premium",
+            "estampa": "nao-declarado",
+            "gola": "gola polo",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "lacoste|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
+          "supplierProductId": "17864",
+          "title": "Gola Polo Premium Lct - Azul Marinho - 1553327453",
+          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-azul-marinho-15533274533",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153653-2.jpeg",
           "sizes": [
+            "GG",
             "XXG"
           ],
           "retailPrice": "140,00",
@@ -3707,12 +3715,47 @@
           "groupKey": "lacoste|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "17338",
-          "title": "Gola Polo Premium Lct - Cinza - 15533274525",
-          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-cinza-15533274525",
+          "supplierProductId": "17865",
+          "title": "Gola Polo Premium Lct - Branco - 15533274534",
+          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-branco-15533274534",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153653-1.jpeg",
+          "sizes": [
+            "P",
+            "M",
+            "G",
+            "GG",
+            "XXG"
+          ],
+          "retailPrice": "140,00",
+          "wholesalePrice": "68,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+          "brandLabel": "Lacoste",
+          "collection": "gola-polo",
+          "detectedColor": "Branco",
+          "baseName": "Gola Polo Premium",
+          "fingerprint": {
+            "marca": "lacoste",
+            "categoria": "gola polo",
+            "modelo": "gola polo premium",
+            "malhaTecido": "premium",
+            "estampa": "nao-declarado",
+            "gola": "gola polo",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "lacoste|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
+          "supplierProductId": "17870",
+          "title": "Gola Polo Premium Lct - Cinza - 15533274539",
+          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-cinza-15533274539",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654-1.jpeg",
           "sizes": [
             "P",
+            "M",
+            "G",
             "GG",
             "XXG"
           ],
@@ -3799,6 +3842,39 @@
           "groupKey": "lacoste|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
+          "supplierProductId": "17871",
+          "title": "Gola Polo Premium Lct - Off white - 15533274540",
+          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-off-white-15533274540",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654-2.jpeg",
+          "sizes": [
+            "P",
+            "M",
+            "G",
+            "GG",
+            "XXG"
+          ],
+          "retailPrice": "140,00",
+          "wholesalePrice": "68,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+          "brandLabel": "Lacoste",
+          "collection": "gola-polo",
+          "detectedColor": "Off White",
+          "baseName": "Gola Polo Premium",
+          "fingerprint": {
+            "marca": "lacoste",
+            "categoria": "gola polo",
+            "modelo": "gola polo premium",
+            "malhaTecido": "premium",
+            "estampa": "nao-declarado",
+            "gola": "gola polo",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "lacoste|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
           "supplierProductId": "16888",
           "title": "Gola Polo Premium Lct - Preto - 15533274520",
           "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-preto-15533274520",
@@ -3829,11 +3905,15 @@
           "groupKey": "lacoste|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "17339",
-          "title": "Gola Polo Premium Lct - Preto - 15533274526",
-          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-preto-15533274526",
+          "supplierProductId": "17869",
+          "title": "Gola Polo Premium Lct - Preto - 15533274538",
+          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-preto-15533274538",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153653.jpeg",
           "sizes": [
+            "P",
+            "M",
+            "G",
+            "GG",
             "XXG"
           ],
           "retailPrice": "140,00",
@@ -3864,6 +3944,39 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-04-21-at-111429-1.jpeg",
           "sizes": [
             "P"
+          ],
+          "retailPrice": "140,00",
+          "wholesalePrice": "68,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+          "brandLabel": "Lacoste",
+          "collection": "gola-polo",
+          "detectedColor": "Verde",
+          "baseName": "Gola Polo Premium",
+          "fingerprint": {
+            "marca": "lacoste",
+            "categoria": "gola polo",
+            "modelo": "gola polo premium",
+            "malhaTecido": "premium",
+            "estampa": "nao-declarado",
+            "gola": "gola polo",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "lacoste|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
+          "supplierProductId": "17866",
+          "title": "Gola Polo Premium Lct - Verde agua - 15533274535",
+          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-verde-agua-15533274535",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-12-08-at-161148.jpeg",
+          "sizes": [
+            "P",
+            "M",
+            "G",
+            "GG",
+            "XXG"
           ],
           "retailPrice": "140,00",
           "wholesalePrice": "68,00",
@@ -3949,12 +4062,16 @@
           "groupKey": "lacoste|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "17336",
-          "title": "Gola Polo Premium Lct - Vermelho - 15533274523",
-          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-vermelho-15533274523",
+          "supplierProductId": "17868",
+          "title": "Gola Polo Premium Lct - Vermelho - 15533274537",
+          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-vermelho-15533274537",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654.jpeg",
           "sizes": [
-            "GG"
+            "P",
+            "M",
+            "G",
+            "GG",
+            "XXG"
           ],
           "retailPrice": "140,00",
           "wholesalePrice": "68,00",
@@ -4007,12 +4124,16 @@
           "groupKey": "lacoste|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "17342",
-          "title": "Gola Polo Premium Lct - Vinho - 15533274529",
-          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-vinho-15533274529",
+          "supplierProductId": "17862",
+          "title": "Gola Polo Premium Lct - Vinho - 15533274532",
+          "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-vinho-15533274532",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153652-1.jpeg",
           "sizes": [
-            "P"
+            "P",
+            "M",
+            "G",
+            "GG",
+            "XXG"
           ],
           "retailPrice": "140,00",
           "wholesalePrice": "68,00",
@@ -4069,7 +4190,6 @@
         "Marrom",
         "Off White",
         "Preto",
-        "Verde",
         "Vermelho",
         "Vinho"
       ],
@@ -4080,7 +4200,7 @@
         "P",
         "XXG"
       ],
-      "count": 15,
+      "count": 12,
       "products": [
         {
           "supplierProductId": "17551",
@@ -4150,6 +4270,7 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212449.jpeg",
           "sizes": [
             "P",
+            "M",
             "GG",
             "XXG"
           ],
@@ -4279,7 +4400,6 @@
           "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-amarelo-golapolorl000013",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212446-1.jpeg",
           "sizes": [
-            "P",
             "M",
             "GG"
           ],
@@ -4310,7 +4430,6 @@
           "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-marrom-golapolorl00009",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212449-2.jpeg",
           "sizes": [
-            "P",
             "M",
             "G",
             "GG",
@@ -4403,64 +4522,6 @@
           "groupKey": "ralph lauren|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "17559",
-          "title": "Gola Polo Premium RL - Verde - golapolorl00015",
-          "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-verde-golapolorl00015",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212447-1.jpeg",
-          "sizes": [
-            "GG"
-          ],
-          "retailPrice": "140,00",
-          "wholesalePrice": "68,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-          "brandLabel": "Ralph Lauren",
-          "collection": "gola-polo",
-          "detectedColor": "Verde",
-          "baseName": "Gola Polo Premium",
-          "fingerprint": {
-            "marca": "ralph lauren",
-            "categoria": "gola polo",
-            "modelo": "gola polo premium",
-            "malhaTecido": "premium",
-            "estampa": "nao-declarado",
-            "gola": "gola polo",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "ralph lauren|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
-          "supplierProductId": "14881",
-          "title": "Gola Polo Premium RL - Vermelho - 801118080",
-          "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-vermelho-801118080",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/img-1860.JPEG",
-          "sizes": [
-            "M"
-          ],
-          "retailPrice": "140,00",
-          "wholesalePrice": "68,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-          "brandLabel": "Ralph Lauren",
-          "collection": "gola-polo",
-          "detectedColor": "Vermelho",
-          "baseName": "Gola Polo Premium",
-          "fingerprint": {
-            "marca": "ralph lauren",
-            "categoria": "gola polo",
-            "modelo": "gola polo premium",
-            "malhaTecido": "premium",
-            "estampa": "nao-declarado",
-            "gola": "gola polo",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "ralph lauren|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
           "supplierProductId": "17475",
           "title": "Gola Polo Premium RL - Vermelho - 801118088",
           "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-vermelho-801118088",
@@ -4493,43 +4554,13 @@
           "groupKey": "ralph lauren|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "14884",
-          "title": "Gola Polo Premium RL - Vinho - 801118083",
-          "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-vinho-801118083",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/img-1863.JPEG",
-          "sizes": [
-            "M",
-            "G",
-            "GG"
-          ],
-          "retailPrice": "140,00",
-          "wholesalePrice": "68,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-          "brandLabel": "Ralph Lauren",
-          "collection": "gola-polo",
-          "detectedColor": "Vinho",
-          "baseName": "Gola Polo Premium",
-          "fingerprint": {
-            "marca": "ralph lauren",
-            "categoria": "gola polo",
-            "modelo": "gola polo premium",
-            "malhaTecido": "premium",
-            "estampa": "nao-declarado",
-            "gola": "gola polo",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "ralph lauren|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
           "supplierProductId": "17555",
           "title": "Gola Polo Premium RL - Vinho - golapolorl0000011",
           "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-vinho-golapolorl0000011",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212448-1.jpeg",
           "sizes": [
-            "P"
+            "P",
+            "XXG"
           ],
           "retailPrice": "140,00",
           "wholesalePrice": "68,00",
@@ -4584,6 +4615,7 @@
         "Off White",
         "Preto",
         "Verde",
+        "Vermelho",
         "Vinho"
       ],
       "sizes": [
@@ -4593,7 +4625,7 @@
         "P",
         "XXG"
       ],
-      "count": 9,
+      "count": 10,
       "products": [
         {
           "supplierProductId": "15031",
@@ -4834,6 +4866,35 @@
           "brandLabel": "Tommy Hilfiger",
           "collection": "gola-polo",
           "detectedColor": "Verde",
+          "baseName": "Gola Polo Premium",
+          "fingerprint": {
+            "marca": "tommy hilfiger",
+            "categoria": "gola polo",
+            "modelo": "gola polo premium",
+            "malhaTecido": "premium",
+            "estampa": "nao-declarado",
+            "gola": "gola polo",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "tommy hilfiger|gola polo|gola polo premium|premium|nao-declarado|gola polo|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
+          "supplierProductId": "17694",
+          "title": "Gola Polo Premium XE - Vermelho - golapoloxe000084",
+          "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-vermelho-golapoloxe000084",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/tommy/whatsapp-image-2026-08-20-at-155250-2.jpeg",
+          "sizes": [
+            "G"
+          ],
+          "retailPrice": "140,00",
+          "wholesalePrice": "68,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+          "brandLabel": "Tommy Hilfiger",
+          "collection": "gola-polo",
+          "detectedColor": "Vermelho",
           "baseName": "Gola Polo Premium",
           "fingerprint": {
             "marca": "tommy hilfiger",
@@ -7166,7 +7227,6 @@
           "sizes": [
             "38",
             "40",
-            "42",
             "44",
             "46",
             "48"
@@ -7235,7 +7295,6 @@
             "38",
             "40",
             "42",
-            "44",
             "46"
           ],
           "retailPrice": "158,00",
@@ -7268,7 +7327,6 @@
             "38",
             "40",
             "42",
-            "44",
             "46",
             "48"
           ],
@@ -7328,10 +7386,7 @@
           "url": "https://www.catalogopoa.com.br/bermuda-sarja-xe-marrom-bermsarjaxe0012",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(transparent):quality(80)/camieeua/catalog/bermuda-sarja/chatgpt-image-30-de-set-de-2026-15-14-28.png",
           "sizes": [
-            "42",
-            "44",
-            "46",
-            "48"
+            "44"
           ],
           "retailPrice": "158,00",
           "wholesalePrice": "75,00",
@@ -7364,8 +7419,7 @@
             "40",
             "42",
             "44",
-            "46",
-            "48"
+            "46"
           ],
           "retailPrice": "158,00",
           "wholesalePrice": "75,00",
@@ -7394,10 +7448,8 @@
           "url": "https://www.catalogopoa.com.br/bermuda-sarja-xe-preto-bermsarjaxe0009",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/bermuda-sarja/whatsapp-image-2024-08-27-at-134437.jpeg",
           "sizes": [
-            "42",
             "44",
-            "46",
-            "48"
+            "46"
           ],
           "retailPrice": "170,00",
           "wholesalePrice": "75,00",
@@ -9837,7 +9889,7 @@
         "M",
         "P"
       ],
-      "count": 23,
+      "count": 22,
       "products": [
         {
           "supplierProductId": "17650",
@@ -10380,35 +10432,6 @@
           "groupKey": "armani exchange|camisetas|camiseta cotton egipcio|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "17654",
-          "title": "Camiseta Cotton Egípcio Arm - Preto - cottarm00031",
-          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-arm-pret-cottarm00031",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/armani/whatsapp-image-2026-11-27-at-171041-2.jpeg",
-          "sizes": [
-            "GG"
-          ],
-          "retailPrice": "119,00",
-          "wholesalePrice": "50,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-          "brandLabel": "Armani Exchange",
-          "collection": "camisetas",
-          "detectedColor": "Preto",
-          "baseName": "Camiseta Cotton Egipcio",
-          "fingerprint": {
-            "marca": "armani exchange",
-            "categoria": "camisetas",
-            "modelo": "camiseta cotton egipcio",
-            "malhaTecido": "tecido-nao-declarado",
-            "estampa": "nao-declarado",
-            "gola": "nao-declarado",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "armani exchange|camisetas|camiseta cotton egipcio|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
           "supplierProductId": "17826",
           "title": "Camiseta Cotton Egípcio Arm - Preto - cottarm00034",
           "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-arm-preto-cottarm00034",
@@ -10874,7 +10897,7 @@
         "P",
         "XXG"
       ],
-      "count": 17,
+      "count": 14,
       "products": [
         {
           "supplierProductId": "17492",
@@ -11006,37 +11029,6 @@
           "groupKey": "armani exchange|camisetas|camiseta supima|supima|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "17748",
-          "title": "Camiseta SUPIMA ARM - Azul Bebe - SupimaArm000020",
-          "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-azul-beb-supimaarm000020",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-12-02-at-114840.jpeg",
-          "sizes": [
-            "P",
-            "M",
-            "G"
-          ],
-          "retailPrice": "150,00",
-          "wholesalePrice": "60,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-          "brandLabel": "Armani Exchange",
-          "collection": "camisetas",
-          "detectedColor": "Azul",
-          "baseName": "Camiseta Supima",
-          "fingerprint": {
-            "marca": "armani exchange",
-            "categoria": "camisetas",
-            "modelo": "camiseta supima",
-            "malhaTecido": "supima",
-            "estampa": "nao-declarado",
-            "gola": "nao-declarado",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "armani exchange|camisetas|camiseta supima|supima|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
           "supplierProductId": "17359",
           "title": "Camiseta SUPIMA ARM - Azul Marinho - supimaArm0000",
           "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-azul-marinho-supimaarm00002",
@@ -11103,7 +11095,6 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-164403-1.jpeg",
           "sizes": [
             "P",
-            "M",
             "GG"
           ],
           "retailPrice": "150,00",
@@ -11165,8 +11156,6 @@
           "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-branco-supimaarm00011",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-161607-1.jpeg",
           "sizes": [
-            "P",
-            "M",
             "GG",
             "XXG"
           ],
@@ -11197,7 +11186,6 @@
           "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-branco-supimaarm000015",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-164403.jpeg",
           "sizes": [
-            "G",
             "GG",
             "XXG"
           ],
@@ -11240,35 +11228,6 @@
           "brandLabel": "Armani Exchange",
           "collection": "camisetas",
           "detectedColor": "Branco",
-          "baseName": "Camiseta Supima",
-          "fingerprint": {
-            "marca": "armani exchange",
-            "categoria": "camisetas",
-            "modelo": "camiseta supima",
-            "malhaTecido": "supima",
-            "estampa": "nao-declarado",
-            "gola": "nao-declarado",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "armani exchange|camisetas|camiseta supima|supima|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
-          "supplierProductId": "17488",
-          "title": "Camiseta SUPIMA ARM - Preto - Supimaarm00008",
-          "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-preto-supimaarm00008",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-161606-1.jpeg",
-          "sizes": [
-            "P"
-          ],
-          "retailPrice": "150,00",
-          "wholesalePrice": "60,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/camisetas/algodao-supima",
-          "brandLabel": "Armani Exchange",
-          "collection": "camisetas",
-          "detectedColor": "Preto",
           "baseName": "Camiseta Supima",
           "fingerprint": {
             "marca": "armani exchange",
@@ -11330,37 +11289,6 @@
           "brandLabel": "Armani Exchange",
           "collection": "camisetas",
           "detectedColor": "Preto",
-          "baseName": "Camiseta Supima",
-          "fingerprint": {
-            "marca": "armani exchange",
-            "categoria": "camisetas",
-            "modelo": "camiseta supima",
-            "malhaTecido": "supima",
-            "estampa": "nao-declarado",
-            "gola": "nao-declarado",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "armani exchange|camisetas|camiseta supima|supima|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
-          "supplierProductId": "17490",
-          "title": "Camiseta SUPIMA ARM - Vermelho - SupimaArm00010",
-          "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-vermelho-supimaarm00010",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-161607.jpeg",
-          "sizes": [
-            "P",
-            "M",
-            "GG"
-          ],
-          "retailPrice": "150,00",
-          "wholesalePrice": "60,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/camisetas/algodao-supima",
-          "brandLabel": "Armani Exchange",
-          "collection": "camisetas",
-          "detectedColor": "Vermelho",
           "baseName": "Camiseta Supima",
           "fingerprint": {
             "marca": "armani exchange",
@@ -12151,7 +12079,6 @@
           "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-hb-basica-bege-cottonhb00022",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/boss/whatsapp-image-2026-12-07-at-161238-1.jpeg",
           "sizes": [
-            "M",
             "G",
             "GG"
           ],
@@ -12893,7 +12820,6 @@
           "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-hb-branco-jerseyhb0043",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/boss/whatsapp-image-2026-09-21-at-091836-3.jpeg",
           "sizes": [
-            "P",
             "M"
           ],
           "retailPrice": "120,00",
@@ -15668,8 +15594,67 @@
         "M",
         "P"
       ],
-      "count": 16,
+      "count": 19,
       "products": [
+        {
+          "supplierProductId": "16404",
+          "title": "Camiseta Cotton Egípcio XE - Azul Royal - 000085",
+          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-azul-roy-000085",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-07-17-at-091814.jpeg",
+          "sizes": [
+            "M",
+            "GG"
+          ],
+          "retailPrice": "120,00",
+          "wholesalePrice": "50,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
+          "brandLabel": "Tommy Hilfiger",
+          "collection": "camisetas",
+          "detectedColor": "Azul",
+          "baseName": "Camiseta Cotton Egipcio",
+          "fingerprint": {
+            "marca": "tommy hilfiger",
+            "categoria": "camisetas",
+            "modelo": "camiseta cotton egipcio",
+            "malhaTecido": "tecido-nao-declarado",
+            "estampa": "nao-declarado",
+            "gola": "nao-declarado",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
+          "supplierProductId": "16410",
+          "title": "Camiseta Cotton Egípcio XE - Azul Royal - 000091",
+          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-azul-royal-000091",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-07-17-at-091809.jpeg",
+          "sizes": [
+            "GG"
+          ],
+          "retailPrice": "120,00",
+          "wholesalePrice": "50,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
+          "brandLabel": "Tommy Hilfiger",
+          "collection": "camisetas",
+          "detectedColor": "Azul",
+          "baseName": "Camiseta Cotton Egipcio",
+          "fingerprint": {
+            "marca": "tommy hilfiger",
+            "categoria": "camisetas",
+            "modelo": "camiseta cotton egipcio",
+            "malhaTecido": "tecido-nao-declarado",
+            "estampa": "nao-declarado",
+            "gola": "nao-declarado",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
         {
           "supplierProductId": "17667",
           "title": "Camiseta Cotton Egípcio XE - Preto com Azul - cott...",
@@ -15750,6 +15735,35 @@
           "brandLabel": "Tommy Hilfiger",
           "collection": "camisetas",
           "detectedColor": "Azul Marinho",
+          "baseName": "Camiseta Cotton Egipcio",
+          "fingerprint": {
+            "marca": "tommy hilfiger",
+            "categoria": "camisetas",
+            "modelo": "camiseta cotton egipcio",
+            "malhaTecido": "tecido-nao-declarado",
+            "estampa": "nao-declarado",
+            "gola": "nao-declarado",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
+          "supplierProductId": "16407",
+          "title": "Camiseta Cotton Egípcio XE - Branco - 000088",
+          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-bra-000088",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-07-17-at-091812.jpeg",
+          "sizes": [
+            "GG"
+          ],
+          "retailPrice": "120,00",
+          "wholesalePrice": "50,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
+          "brandLabel": "Tommy Hilfiger",
+          "collection": "camisetas",
+          "detectedColor": "Branco",
           "baseName": "Camiseta Cotton Egipcio",
           "fingerprint": {
             "marca": "tommy hilfiger",
@@ -15922,7 +15936,6 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-12-07-at-161241-4.jpeg",
           "sizes": [
             "M",
-            "G",
             "GG"
           ],
           "retailPrice": "120,00",
@@ -15931,6 +15944,36 @@
           "brandLabel": "Tommy Hilfiger",
           "collection": "camisetas",
           "detectedColor": "Branco",
+          "baseName": "Camiseta Cotton Egipcio",
+          "fingerprint": {
+            "marca": "tommy hilfiger",
+            "categoria": "camisetas",
+            "modelo": "camiseta cotton egipcio",
+            "malhaTecido": "tecido-nao-declarado",
+            "estampa": "nao-declarado",
+            "gola": "nao-declarado",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
+          "supplierProductId": "16403",
+          "title": "Camiseta Cotton Egípcio XE - Marrom - 000084",
+          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-marrom-000084",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-07-17-at-091815.jpeg",
+          "sizes": [
+            "M",
+            "GG"
+          ],
+          "retailPrice": "120,00",
+          "wholesalePrice": "50,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
+          "brandLabel": "Tommy Hilfiger",
+          "collection": "camisetas",
+          "detectedColor": "Marrom",
           "baseName": "Camiseta Cotton Egipcio",
           "fingerprint": {
             "marca": "tommy hilfiger",
@@ -16043,37 +16086,6 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-11-27-at-171044-1.jpeg",
           "sizes": [
             "P"
-          ],
-          "retailPrice": "120,00",
-          "wholesalePrice": "50,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-          "brandLabel": "Tommy Hilfiger",
-          "collection": "camisetas",
-          "detectedColor": "Preto",
-          "baseName": "Camiseta Cotton Egipcio",
-          "fingerprint": {
-            "marca": "tommy hilfiger",
-            "categoria": "camisetas",
-            "modelo": "camiseta cotton egipcio",
-            "malhaTecido": "tecido-nao-declarado",
-            "estampa": "nao-declarado",
-            "gola": "nao-declarado",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
-          "supplierProductId": "17828",
-          "title": "Camiseta Cotton Egípcio XE - Preto - cottxe00107",
-          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-preto-cottxe00107",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-12-07-at-161241.jpeg",
-          "sizes": [
-            "M",
-            "G",
-            "GG"
           ],
           "retailPrice": "120,00",
           "wholesalePrice": "50,00",
@@ -16291,6 +16303,35 @@
           "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio basica|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
+          "supplierProductId": "16514",
+          "title": "Camiseta Cotton Egípcio XE Básica - Azul Marinho -...",
+          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-azul-marinho-cottxe0003",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camisetas-th/whatsapp-image-2026-07-29-at-104952.jpeg",
+          "sizes": [
+            "GG"
+          ],
+          "retailPrice": "120,00",
+          "wholesalePrice": "50,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
+          "brandLabel": "Tommy Hilfiger",
+          "collection": "camisetas",
+          "detectedColor": "Azul Marinho",
+          "baseName": "Camiseta Cotton Egipcio Basica",
+          "fingerprint": {
+            "marca": "tommy hilfiger",
+            "categoria": "camisetas",
+            "modelo": "camiseta cotton egipcio basica",
+            "malhaTecido": "tecido-nao-declarado",
+            "estampa": "nao-declarado",
+            "gola": "nao-declarado",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio basica|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
           "supplierProductId": "17841",
           "title": "Camiseta Cotton Egípcio XE Básica - Azul marinho -...",
           "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-azul-marinho-cottxe00119",
@@ -16322,12 +16363,11 @@
           "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio basica|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "16824",
+          "supplierProductId": "16523",
           "title": "Camiseta Cotton Egípcio XE Básica - Bege - cottxe0...",
-          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-bege-cottxe0022",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-09-04-at-102038-3.jpeg",
+          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-bege-cottxe0012",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camisetas-th/whatsapp-image-2026-07-29-at-104950-6.jpeg",
           "sizes": [
-            "M",
             "GG"
           ],
           "retailPrice": "120,00",
@@ -16352,11 +16392,12 @@
           "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio basica|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "16835",
-          "title": "Camiseta Cotton Egípcio XE Básica - bege - cottxe0...",
-          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-bege-cottxe0033",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-09-04-at-102042-3.jpeg",
+          "supplierProductId": "16824",
+          "title": "Camiseta Cotton Egípcio XE Básica - Bege - cottxe0...",
+          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-bege-cottxe0022",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-09-04-at-102038-3.jpeg",
           "sizes": [
+            "M",
             "GG"
           ],
           "retailPrice": "120,00",
@@ -16536,7 +16577,6 @@
           "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-branco-cottxe00117",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-12-07-at-161240-4.jpeg",
           "sizes": [
-            "G",
             "GG"
           ],
           "retailPrice": "120,00",
@@ -16634,6 +16674,35 @@
           "brandLabel": "Tommy Hilfiger",
           "collection": "camisetas",
           "detectedColor": "Cott",
+          "baseName": "Camiseta Cotton Egipcio Basica",
+          "fingerprint": {
+            "marca": "tommy hilfiger",
+            "categoria": "camisetas",
+            "modelo": "camiseta cotton egipcio basica",
+            "malhaTecido": "tecido-nao-declarado",
+            "estampa": "nao-declarado",
+            "gola": "nao-declarado",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio basica|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
+          "supplierProductId": "16521",
+          "title": "Camiseta Cotton Egípcio XE Básica - Marrom - cott...",
+          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-marrom-cottxe0010",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camisetas-th/whatsapp-image-2026-07-29-at-104951-3.jpeg",
+          "sizes": [
+            "GG"
+          ],
+          "retailPrice": "120,00",
+          "wholesalePrice": "50,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
+          "brandLabel": "Tommy Hilfiger",
+          "collection": "camisetas",
+          "detectedColor": "Marrom",
           "baseName": "Camiseta Cotton Egipcio Basica",
           "fingerprint": {
             "marca": "tommy hilfiger",
@@ -16770,35 +16839,6 @@
           "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio basica|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "17378",
-          "title": "Camiseta Cotton Egípcio XE Básica - Off White - co...",
-          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-off-white-cottxe0075",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-11-06-at-163256-1.jpeg",
-          "sizes": [
-            "GG"
-          ],
-          "retailPrice": "120,00",
-          "wholesalePrice": "50,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
-          "brandLabel": "Tommy Hilfiger",
-          "collection": "camisetas",
-          "detectedColor": "Off White",
-          "baseName": "Camiseta Cotton Egipcio Basica",
-          "fingerprint": {
-            "marca": "tommy hilfiger",
-            "categoria": "camisetas",
-            "modelo": "camiseta cotton egipcio basica",
-            "malhaTecido": "tecido-nao-declarado",
-            "estampa": "nao-declarado",
-            "gola": "nao-declarado",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio basica|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
           "supplierProductId": "16827",
           "title": "Camiseta Cotton Egípcio XE Básica - Preto - cottxe...",
           "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-pret-cottxe0025",
@@ -16810,36 +16850,6 @@
           "retailPrice": "120,00",
           "wholesalePrice": "50,00",
           "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
-          "brandLabel": "Tommy Hilfiger",
-          "collection": "camisetas",
-          "detectedColor": "Preto",
-          "baseName": "Camiseta Cotton Egipcio Basica",
-          "fingerprint": {
-            "marca": "tommy hilfiger",
-            "categoria": "camisetas",
-            "modelo": "camiseta cotton egipcio basica",
-            "malhaTecido": "tecido-nao-declarado",
-            "estampa": "nao-declarado",
-            "gola": "nao-declarado",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "tommy hilfiger|camisetas|camiseta cotton egipcio basica|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
-          "supplierProductId": "17834",
-          "title": "Camiseta Cotton Egípcio XE Básica - Preto - cottx...",
-          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-preto-cottxe00114",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-11-06-at-163257.jpeg",
-          "sizes": [
-            "M",
-            "GG"
-          ],
-          "retailPrice": "120,00",
-          "wholesalePrice": "50,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
           "brandLabel": "Tommy Hilfiger",
           "collection": "camisetas",
           "detectedColor": "Preto",
@@ -17068,35 +17078,6 @@
           "brandLabel": "Tommy Hilfiger",
           "collection": "camisetas",
           "detectedColor": "Azul",
-          "baseName": "Camiseta Pima Jersey",
-          "fingerprint": {
-            "marca": "tommy hilfiger",
-            "categoria": "camisetas",
-            "modelo": "camiseta pima jersey",
-            "malhaTecido": "pima jersey",
-            "estampa": "nao-declarado",
-            "gola": "nao-declarado",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "tommy hilfiger|camisetas|camiseta pima jersey|pima jersey|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
-          "supplierProductId": "14135",
-          "title": "Camiseta PIMA JERSEY XE - Azul claro - 054",
-          "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-azul-claro-054",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/whatsapp-image-2025-02-21-at-123520.jpeg",
-          "sizes": [
-            "P"
-          ],
-          "retailPrice": "120,00",
-          "wholesalePrice": "50,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/camisetas/pi",
-          "brandLabel": "Tommy Hilfiger",
-          "collection": "camisetas",
-          "detectedColor": "Azul Claro",
           "baseName": "Camiseta Pima Jersey",
           "fingerprint": {
             "marca": "tommy hilfiger",
@@ -18295,6 +18276,36 @@
           "groupKey": "tommy hilfiger|camisetas|camiseta pima jersey|pima jersey|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
+          "supplierProductId": "17743",
+          "title": "Camiseta PIMA JERSEY XE - Marrom Café - pimajersey...",
+          "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-marrom-cafe-pimajerseyxe00160",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/whatsapp-image-2026-12-01-at-172603.jpeg",
+          "sizes": [
+            "G",
+            "GG"
+          ],
+          "retailPrice": "120,00",
+          "wholesalePrice": "50,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+          "brandLabel": "Tommy Hilfiger",
+          "collection": "camisetas",
+          "detectedColor": "Marrom",
+          "baseName": "Camiseta Pima Jersey",
+          "fingerprint": {
+            "marca": "tommy hilfiger",
+            "categoria": "camisetas",
+            "modelo": "camiseta pima jersey",
+            "malhaTecido": "pima jersey",
+            "estampa": "nao-declarado",
+            "gola": "nao-declarado",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "tommy hilfiger|camisetas|camiseta pima jersey|pima jersey|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
           "supplierProductId": "17802",
           "title": "Camiseta PIMA JERSEY XE - Marrom - pimajerseyxe001...",
           "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-marrom-pimajerseyxe00167",
@@ -18783,6 +18794,7 @@
           "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-verde-pimajerseyxe00155",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/whatsapp-image-2026-08-19-at-161329-6.jpeg",
           "sizes": [
+            "G",
             "GG",
             "XXG"
           ],
@@ -20323,38 +20335,6 @@
         "construcao": "nao-declarado"
       },
       "groupKey": "tommy hilfiger|casacos|moletom c capuz|moletom|nao-declarado|capuz|nao-declarado|nao-declarado|nao-declarado|nao-declarado",
-      "lane": "individual"
-    },
-    {
-      "supplierProductId": "17333",
-      "title": "Gola Polo Premium XE - vermelho - GolapoloXEziper0...",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-vermelho-golapoloxeziper0001",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/tommy/whatsapp-image-2026-11-02-at-153654-4.jpeg",
-      "sizes": [
-        "P",
-        "M",
-        "XXG"
-      ],
-      "retailPrice": "140,00",
-      "wholesalePrice": "68,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-      "brandLabel": "Tommy Hilfiger",
-      "collection": "gola-polo",
-      "detectedColor": "Vermelho",
-      "baseName": "Gola Polo Premium",
-      "fingerprint": {
-        "marca": "tommy hilfiger",
-        "categoria": "gola polo",
-        "modelo": "gola polo premium",
-        "malhaTecido": "premium",
-        "estampa": "nao-declarado",
-        "gola": "gola polo",
-        "fechamento": "ziper",
-        "manga": "nao-declarado",
-        "modelagem": "nao-declarado",
-        "construcao": "nao-declarado"
-      },
-      "groupKey": "tommy hilfiger|gola polo|gola polo premium|premium|nao-declarado|gola polo|ziper|nao-declarado|nao-declarado|nao-declarado",
       "lane": "individual"
     },
     {

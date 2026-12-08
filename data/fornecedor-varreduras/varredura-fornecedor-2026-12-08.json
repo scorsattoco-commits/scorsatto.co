@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:25:32Z",
+  "generatedAt": "2026-12-08T22:18:29Z",
   "categoryCount": 40,
   "siteCategories": [
     {
@@ -274,8 +274,8 @@
       "selectableOnly": true
     }
   ],
-  "scrapedItems": 2107,
-  "candidateCount": 593,
+  "scrapedItems": 2090,
+  "candidateCount": 592,
   "priorityCount": 36,
   "errors": [],
   "siteProductCount": 388,
@@ -3564,6 +3564,78 @@
       "collection": "camisetas"
     },
     {
+      "supplierProductId": "17865",
+      "title": "Gola Polo Premium Lct - Branco - 15533274534",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-branco-15533274534",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153653-1.jpeg",
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "retailPrice": "140,00",
+      "wholesalePrice": "68,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+      "brandLabel": "Lacoste",
+      "collection": "gola-polo"
+    },
+    {
+      "supplierProductId": "17870",
+      "title": "Gola Polo Premium Lct - Cinza - 15533274539",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-cinza-15533274539",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654-1.jpeg",
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "retailPrice": "140,00",
+      "wholesalePrice": "68,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+      "brandLabel": "Lacoste",
+      "collection": "gola-polo"
+    },
+    {
+      "supplierProductId": "17871",
+      "title": "Gola Polo Premium Lct - Off white - 15533274540",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-off-white-15533274540",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654-2.jpeg",
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "retailPrice": "140,00",
+      "wholesalePrice": "68,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+      "brandLabel": "Lacoste",
+      "collection": "gola-polo"
+    },
+    {
+      "supplierProductId": "17869",
+      "title": "Gola Polo Premium Lct - Preto - 15533274538",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-preto-15533274538",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153653.jpeg",
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "retailPrice": "140,00",
+      "wholesalePrice": "68,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+      "brandLabel": "Lacoste",
+      "collection": "gola-polo"
+    },
+    {
       "supplierProductId": "17552",
       "title": "Gola Polo Premium RL - Bege - golapolorl000008",
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-bege-golapolorl000008",
@@ -3604,24 +3676,6 @@
       "title": "Gola Polo Premium RL - Cinza - golapolorl000010",
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-cinza-golapolorl000010",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212448-2.jpeg",
-      "sizes": [
-        "P",
-        "M",
-        "G",
-        "GG",
-        "XXG"
-      ],
-      "retailPrice": "140,00",
-      "wholesalePrice": "68,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-      "brandLabel": "Ralph Lauren",
-      "collection": "gola-polo"
-    },
-    {
-      "supplierProductId": "17553",
-      "title": "Gola Polo Premium RL - Marrom - golapolorl00009",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-marrom-golapolorl00009",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212449-2.jpeg",
       "sizes": [
         "P",
         "M",
@@ -3703,23 +3757,6 @@
       "retailPrice": "150,00",
       "wholesalePrice": "60,00",
       "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Armani Exchange",
-      "collection": "camisetas"
-    },
-    {
-      "supplierProductId": "17491",
-      "title": "Camiseta SUPIMA ARM - Branco - SupimaArm00011",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-branco-supimaarm00011",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-161607-1.jpeg",
-      "sizes": [
-        "P",
-        "M",
-        "GG",
-        "XXG"
-      ],
-      "retailPrice": "150,00",
-      "wholesalePrice": "60,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/algodao-supima",
       "brandLabel": "Armani Exchange",
       "collection": "camisetas"
     },
@@ -3976,40 +4013,6 @@
       "wholesalePrice": "68,00",
       "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
       "brandLabel": "Lacoste",
-      "collection": "gola-polo"
-    },
-    {
-      "supplierProductId": "17546",
-      "title": "Gola Polo Premium RL - Off white - golapolorl00000",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-off-whi-golapolorl000001",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212450.jpeg",
-      "sizes": [
-        "P",
-        "G",
-        "GG",
-        "XXG"
-      ],
-      "retailPrice": "140,00",
-      "wholesalePrice": "68,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-      "brandLabel": "Ralph Lauren",
-      "collection": "gola-polo"
-    },
-    {
-      "supplierProductId": "17696",
-      "title": "Gola Polo Premium XE - Cinza Claro - golapolo00000...",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-cinza-claro-golapolo0000084",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/plus-size/whatsapp-image-2024-08-14-at-170837-2.jpeg",
-      "sizes": [
-        "P",
-        "G",
-        "GG",
-        "XXG"
-      ],
-      "retailPrice": "140,00",
-      "wholesalePrice": "68,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-      "brandLabel": "Tommy Hilfiger",
       "collection": "gola-polo"
     }
   ],
@@ -4882,7 +4885,6 @@
       "sizes": [
         "38",
         "40",
-        "42",
         "44",
         "46",
         "48"
@@ -4938,7 +4940,6 @@
         "38",
         "40",
         "42",
-        "44",
         "46",
         "48"
       ],
@@ -4957,7 +4958,6 @@
         "38",
         "40",
         "42",
-        "44",
         "46"
       ],
       "retailPrice": "158,00",
@@ -4972,10 +4972,7 @@
       "url": "https://www.catalogopoa.com.br/bermuda-sarja-xe-marrom-bermsarjaxe0012",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(transparent):quality(80)/camieeua/catalog/bermuda-sarja/chatgpt-image-30-de-set-de-2026-15-14-28.png",
       "sizes": [
-        "42",
-        "44",
-        "46",
-        "48"
+        "44"
       ],
       "retailPrice": "158,00",
       "wholesalePrice": "75,00",
@@ -5007,8 +5004,7 @@
         "40",
         "42",
         "44",
-        "46",
-        "48"
+        "46"
       ],
       "retailPrice": "158,00",
       "wholesalePrice": "75,00",
@@ -5022,10 +5018,8 @@
       "url": "https://www.catalogopoa.com.br/bermuda-sarja-xe-preto-bermsarjaxe0009",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/bermuda-sarja/whatsapp-image-2024-08-27-at-134437.jpeg",
       "sizes": [
-        "42",
         "44",
-        "46",
-        "48"
+        "46"
       ],
       "retailPrice": "170,00",
       "wholesalePrice": "75,00",
@@ -6801,20 +6795,6 @@
       "collection": "camisetas"
     },
     {
-      "supplierProductId": "17654",
-      "title": "Camiseta Cotton Egípcio Arm - Preto - cottarm00031",
-      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-arm-pret-cottarm00031",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/armani/whatsapp-image-2026-11-27-at-171041-2.jpeg",
-      "sizes": [
-        "GG"
-      ],
-      "retailPrice": "119,00",
-      "wholesalePrice": "50,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Armani Exchange",
-      "collection": "camisetas"
-    },
-    {
       "supplierProductId": "17826",
       "title": "Camiseta Cotton Egípcio Arm - Preto - cottarm00034",
       "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-arm-preto-cottarm00034",
@@ -7038,22 +7018,6 @@
       "collection": "camisetas"
     },
     {
-      "supplierProductId": "17748",
-      "title": "Camiseta SUPIMA ARM - Azul Bebe - SupimaArm000020",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-azul-beb-supimaarm000020",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-12-02-at-114840.jpeg",
-      "sizes": [
-        "P",
-        "M",
-        "G"
-      ],
-      "retailPrice": "150,00",
-      "wholesalePrice": "60,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Armani Exchange",
-      "collection": "camisetas"
-    },
-    {
       "supplierProductId": "17489",
       "title": "Camiseta SUPIMA ARM - Azul Marinho - SupimaArm0000",
       "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-azul-marinho-supimaarm00009",
@@ -7092,7 +7056,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-164403-1.jpeg",
       "sizes": [
         "P",
-        "M",
         "GG"
       ],
       "retailPrice": "150,00",
@@ -7191,7 +7154,6 @@
       "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-branco-supimaarm000015",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-164403.jpeg",
       "sizes": [
-        "G",
         "GG",
         "XXG"
       ],
@@ -7225,8 +7187,6 @@
       "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-branco-supimaarm00011",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-161607-1.jpeg",
       "sizes": [
-        "P",
-        "M",
         "GG",
         "XXG"
       ],
@@ -7260,36 +7220,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-164403-3.jpeg",
       "sizes": [
         "P"
-      ],
-      "retailPrice": "150,00",
-      "wholesalePrice": "60,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/algodao-supima",
-      "brandLabel": "Armani Exchange",
-      "collection": "camisetas"
-    },
-    {
-      "supplierProductId": "17488",
-      "title": "Camiseta SUPIMA ARM - Preto - Supimaarm00008",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-preto-supimaarm00008",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-161606-1.jpeg",
-      "sizes": [
-        "P"
-      ],
-      "retailPrice": "150,00",
-      "wholesalePrice": "60,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/algodao-supima",
-      "brandLabel": "Armani Exchange",
-      "collection": "camisetas"
-    },
-    {
-      "supplierProductId": "17490",
-      "title": "Camiseta SUPIMA ARM - Vermelho - SupimaArm00010",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-vermelho-supimaarm00010",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-161607.jpeg",
-      "sizes": [
-        "P",
-        "M",
-        "GG"
       ],
       "retailPrice": "150,00",
       "wholesalePrice": "60,00",
@@ -7623,7 +7553,6 @@
       "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-hb-basica-bege-cottonhb00022",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/boss/whatsapp-image-2026-12-07-at-161238-1.jpeg",
       "sizes": [
-        "M",
         "G",
         "GG"
       ],
@@ -7961,7 +7890,6 @@
       "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-hb-branco-jerseyhb0043",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/boss/whatsapp-image-2026-09-21-at-091836-3.jpeg",
       "sizes": [
-        "P",
         "M"
       ],
       "retailPrice": "120,00",
@@ -9200,6 +9128,35 @@
       "collection": "camisetas"
     },
     {
+      "supplierProductId": "16404",
+      "title": "Camiseta Cotton Egípcio XE - Azul Royal - 000085",
+      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-azul-roy-000085",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-07-17-at-091814.jpeg",
+      "sizes": [
+        "M",
+        "GG"
+      ],
+      "retailPrice": "120,00",
+      "wholesalePrice": "50,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
+      "brandLabel": "Tommy Hilfiger",
+      "collection": "camisetas"
+    },
+    {
+      "supplierProductId": "16410",
+      "title": "Camiseta Cotton Egípcio XE - Azul Royal - 000091",
+      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-azul-royal-000091",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-07-17-at-091809.jpeg",
+      "sizes": [
+        "GG"
+      ],
+      "retailPrice": "120,00",
+      "wholesalePrice": "50,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
+      "brandLabel": "Tommy Hilfiger",
+      "collection": "camisetas"
+    },
+    {
       "supplierProductId": "17662",
       "title": "Camiseta Cotton Egípcio XE - Azul marinho - cottxe...",
       "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-azul-marinho-cottxe0093",
@@ -9213,6 +9170,20 @@
       "retailPrice": "120,00",
       "wholesalePrice": "50,00",
       "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+      "brandLabel": "Tommy Hilfiger",
+      "collection": "camisetas"
+    },
+    {
+      "supplierProductId": "16407",
+      "title": "Camiseta Cotton Egípcio XE - Branco - 000088",
+      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-bra-000088",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-07-17-at-091812.jpeg",
+      "sizes": [
+        "GG"
+      ],
+      "retailPrice": "120,00",
+      "wholesalePrice": "50,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
       "brandLabel": "Tommy Hilfiger",
       "collection": "camisetas"
     },
@@ -9253,7 +9224,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-12-07-at-161241-4.jpeg",
       "sizes": [
         "M",
-        "G",
         "GG"
       ],
       "retailPrice": "120,00",
@@ -9289,6 +9259,21 @@
       "retailPrice": "120,00",
       "wholesalePrice": "50,00",
       "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+      "brandLabel": "Tommy Hilfiger",
+      "collection": "camisetas"
+    },
+    {
+      "supplierProductId": "16403",
+      "title": "Camiseta Cotton Egípcio XE - Marrom - 000084",
+      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-marrom-000084",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-07-17-at-091815.jpeg",
+      "sizes": [
+        "M",
+        "GG"
+      ],
+      "retailPrice": "120,00",
+      "wholesalePrice": "50,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
       "brandLabel": "Tommy Hilfiger",
       "collection": "camisetas"
     },
@@ -9330,22 +9315,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-11-27-at-171044-2.jpeg",
       "sizes": [
         "P"
-      ],
-      "retailPrice": "120,00",
-      "wholesalePrice": "50,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Tommy Hilfiger",
-      "collection": "camisetas"
-    },
-    {
-      "supplierProductId": "17828",
-      "title": "Camiseta Cotton Egípcio XE - Preto - cottxe00107",
-      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-preto-cottxe00107",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-12-07-at-161241.jpeg",
-      "sizes": [
-        "M",
-        "G",
-        "GG"
       ],
       "retailPrice": "120,00",
       "wholesalePrice": "50,00",
@@ -9445,6 +9414,20 @@
       "collection": "camisetas"
     },
     {
+      "supplierProductId": "16514",
+      "title": "Camiseta Cotton Egípcio XE Básica - Azul Marinho -...",
+      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-azul-marinho-cottxe0003",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camisetas-th/whatsapp-image-2026-07-29-at-104952.jpeg",
+      "sizes": [
+        "GG"
+      ],
+      "retailPrice": "120,00",
+      "wholesalePrice": "50,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
+      "brandLabel": "Tommy Hilfiger",
+      "collection": "camisetas"
+    },
+    {
       "supplierProductId": "17250",
       "title": "Camiseta Cotton Egípcio XE Básica - Azul Royal - c...",
       "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-azul-royal-cottxe0054",
@@ -9502,6 +9485,20 @@
       "retailPrice": "120,00",
       "wholesalePrice": "50,00",
       "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+      "brandLabel": "Tommy Hilfiger",
+      "collection": "camisetas"
+    },
+    {
+      "supplierProductId": "16523",
+      "title": "Camiseta Cotton Egípcio XE Básica - Bege - cottxe0...",
+      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-bege-cottxe0012",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camisetas-th/whatsapp-image-2026-07-29-at-104950-6.jpeg",
+      "sizes": [
+        "GG"
+      ],
+      "retailPrice": "120,00",
+      "wholesalePrice": "50,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
       "brandLabel": "Tommy Hilfiger",
       "collection": "camisetas"
     },
@@ -9617,12 +9614,25 @@
       "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-branco-cottxe00117",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-12-07-at-161240-4.jpeg",
       "sizes": [
-        "G",
         "GG"
       ],
       "retailPrice": "120,00",
       "wholesalePrice": "50,00",
       "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+      "brandLabel": "Tommy Hilfiger",
+      "collection": "camisetas"
+    },
+    {
+      "supplierProductId": "16521",
+      "title": "Camiseta Cotton Egípcio XE Básica - Marrom - cott...",
+      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-marrom-cottxe0010",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camisetas-th/whatsapp-image-2026-07-29-at-104951-3.jpeg",
+      "sizes": [
+        "GG"
+      ],
+      "retailPrice": "120,00",
+      "wholesalePrice": "50,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
       "brandLabel": "Tommy Hilfiger",
       "collection": "camisetas"
     },
@@ -9648,20 +9658,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-10-01-at-230126.jpeg",
       "sizes": [
         "M",
-        "GG"
-      ],
-      "retailPrice": "120,00",
-      "wholesalePrice": "50,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
-      "brandLabel": "Tommy Hilfiger",
-      "collection": "camisetas"
-    },
-    {
-      "supplierProductId": "17378",
-      "title": "Camiseta Cotton Egípcio XE Básica - Off White - co...",
-      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-off-white-cottxe0075",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-11-06-at-163256-1.jpeg",
-      "sizes": [
         "GG"
       ],
       "retailPrice": "120,00",
@@ -9697,21 +9693,6 @@
       "retailPrice": "120,00",
       "wholesalePrice": "50,00",
       "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
-      "brandLabel": "Tommy Hilfiger",
-      "collection": "camisetas"
-    },
-    {
-      "supplierProductId": "17834",
-      "title": "Camiseta Cotton Egípcio XE Básica - Preto - cottx...",
-      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-preto-cottxe00114",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-11-06-at-163257.jpeg",
-      "sizes": [
-        "M",
-        "GG"
-      ],
-      "retailPrice": "120,00",
-      "wholesalePrice": "50,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
       "brandLabel": "Tommy Hilfiger",
       "collection": "camisetas"
     },
@@ -9796,20 +9777,6 @@
       "sizes": [
         "M",
         "G",
-        "GG"
-      ],
-      "retailPrice": "120,00",
-      "wholesalePrice": "50,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/cotton-egipcio",
-      "brandLabel": "Tommy Hilfiger",
-      "collection": "camisetas"
-    },
-    {
-      "supplierProductId": "16835",
-      "title": "Camiseta Cotton Egípcio XE Básica - bege - cottxe0...",
-      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-bege-cottxe0033",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-09-04-at-102042-3.jpeg",
-      "sizes": [
         "GG"
       ],
       "retailPrice": "120,00",
@@ -9976,20 +9943,6 @@
       "retailPrice": "120,00",
       "wholesalePrice": "50,00",
       "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Tommy Hilfiger",
-      "collection": "camisetas"
-    },
-    {
-      "supplierProductId": "14135",
-      "title": "Camiseta PIMA JERSEY XE - Azul claro - 054",
-      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-azul-claro-054",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/whatsapp-image-2025-02-21-at-123520.jpeg",
-      "sizes": [
-        "P"
-      ],
-      "retailPrice": "120,00",
-      "wholesalePrice": "50,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/pi",
       "brandLabel": "Tommy Hilfiger",
       "collection": "camisetas"
     },
@@ -10412,6 +10365,21 @@
       "collection": "camisetas"
     },
     {
+      "supplierProductId": "17743",
+      "title": "Camiseta PIMA JERSEY XE - Marrom Café - pimajersey...",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-marrom-cafe-pimajerseyxe00160",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/whatsapp-image-2026-12-01-at-172603.jpeg",
+      "sizes": [
+        "G",
+        "GG"
+      ],
+      "retailPrice": "120,00",
+      "wholesalePrice": "50,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+      "brandLabel": "Tommy Hilfiger",
+      "collection": "camisetas"
+    },
+    {
       "supplierProductId": "17740",
       "title": "Camiseta PIMA JERSEY XE - Marrom Claro - pimajers...",
       "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-marrom-claro-pimajerseyxe00157",
@@ -10618,6 +10586,7 @@
       "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-verde-pimajerseyxe00155",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/whatsapp-image-2026-08-19-at-161329-6.jpeg",
       "sizes": [
+        "G",
         "GG",
         "XXG"
       ],
@@ -11068,7 +11037,7 @@
       ],
       "retailPrice": "120,00",
       "wholesalePrice": "55,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+      "categoryUrl": "https://www.catalogopoa.com.br/camisetas/texturizada",
       "brandLabel": "Tommy Hilfiger",
       "collection": "camisetas"
     },
@@ -11840,20 +11809,6 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "14850",
-      "title": "Gola Polo Premium HB - Amarelo - polohb0002",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-hb-amarelo-polohb0002",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/gola-polo-hb/img-1823-1.JPEG",
-      "sizes": [
-        "G"
-      ],
-      "retailPrice": "140,00",
-      "wholesalePrice": "68,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-      "brandLabel": "Hugo Boss",
-      "collection": "gola-polo"
-    },
-    {
       "supplierProductId": "17013",
       "title": "Gola Polo Premium HB - Azul Marinho - polohb00033",
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-hb-azul-marinho-polohb00033",
@@ -12079,20 +12034,6 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "17702",
-      "title": "Gola Polo Premium HB - Vermelho - golapolohb000001",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-hb-vermelho-golapolohb000001",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/gola-polo-hb/whatsapp-image-2026-02-02-at-160123-2.jpeg",
-      "sizes": [
-        "M"
-      ],
-      "retailPrice": "140,00",
-      "wholesalePrice": "68,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-      "brandLabel": "Hugo Boss",
-      "collection": "gola-polo"
-    },
-    {
       "supplierProductId": "15669",
       "title": "Gola Polo Premium HB - Vermelho - polohb00023",
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-hb-vermelho-polohb00023",
@@ -12121,6 +12062,24 @@
       "collection": "gola-polo"
     },
     {
+      "supplierProductId": "17861",
+      "title": "Gola Polo Premium Lct - Azul - 15533274531",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-azul-15533274531",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153652.jpeg",
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "retailPrice": "140,00",
+      "wholesalePrice": "68,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+      "brandLabel": "Lacoste",
+      "collection": "gola-polo"
+    },
+    {
       "supplierProductId": "15602",
       "title": "Gola Polo Premium Lct - Azul Bebe - 15533274583",
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-azul-bebe-15533274583",
@@ -12135,11 +12094,30 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "17341",
-      "title": "Gola Polo Premium Lct - Azul Marinho - 15533274528",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-azul-marinho-15533274528",
+      "supplierProductId": "17864",
+      "title": "Gola Polo Premium Lct - Azul Marinho - 1553327453",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-azul-marinho-15533274533",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153653-2.jpeg",
       "sizes": [
+        "GG",
+        "XXG"
+      ],
+      "retailPrice": "140,00",
+      "wholesalePrice": "68,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+      "brandLabel": "Lacoste",
+      "collection": "gola-polo"
+    },
+    {
+      "supplierProductId": "17867",
+      "title": "Gola Polo Premium Lct - Azul Royal - 15533274536",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-azul-royal-15533274536",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-12-08-at-161148-1.jpeg",
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
         "XXG"
       ],
       "retailPrice": "140,00",
@@ -12178,6 +12156,24 @@
       "collection": "gola-polo"
     },
     {
+      "supplierProductId": "17865",
+      "title": "Gola Polo Premium Lct - Branco - 15533274534",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-branco-15533274534",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153653-1.jpeg",
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "retailPrice": "140,00",
+      "wholesalePrice": "68,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+      "brandLabel": "Lacoste",
+      "collection": "gola-polo"
+    },
+    {
       "supplierProductId": "15085",
       "title": "Gola Polo Premium Lct - Branco - 15533274575",
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-branco-15533274575",
@@ -12192,12 +12188,14 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "17338",
-      "title": "Gola Polo Premium Lct - Cinza - 15533274525",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-cinza-15533274525",
+      "supplierProductId": "17870",
+      "title": "Gola Polo Premium Lct - Cinza - 15533274539",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-cinza-15533274539",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654-1.jpeg",
       "sizes": [
         "P",
+        "M",
+        "G",
         "GG",
         "XXG"
       ],
@@ -12239,6 +12237,24 @@
       "collection": "gola-polo"
     },
     {
+      "supplierProductId": "17871",
+      "title": "Gola Polo Premium Lct - Off white - 15533274540",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-off-white-15533274540",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654-2.jpeg",
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "retailPrice": "140,00",
+      "wholesalePrice": "68,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+      "brandLabel": "Lacoste",
+      "collection": "gola-polo"
+    },
+    {
       "supplierProductId": "16888",
       "title": "Gola Polo Premium Lct - Preto - 15533274520",
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-preto-15533274520",
@@ -12254,11 +12270,15 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "17339",
-      "title": "Gola Polo Premium Lct - Preto - 15533274526",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-preto-15533274526",
+      "supplierProductId": "17869",
+      "title": "Gola Polo Premium Lct - Preto - 15533274538",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-preto-15533274538",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153653.jpeg",
       "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
         "XXG"
       ],
       "retailPrice": "140,00",
@@ -12274,6 +12294,24 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-04-21-at-111429-1.jpeg",
       "sizes": [
         "P"
+      ],
+      "retailPrice": "140,00",
+      "wholesalePrice": "68,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+      "brandLabel": "Lacoste",
+      "collection": "gola-polo"
+    },
+    {
+      "supplierProductId": "17866",
+      "title": "Gola Polo Premium Lct - Verde agua - 15533274535",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-verde-agua-15533274535",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-12-08-at-161148.jpeg",
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
       ],
       "retailPrice": "140,00",
       "wholesalePrice": "68,00",
@@ -12299,12 +12337,16 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "17336",
-      "title": "Gola Polo Premium Lct - Vermelho - 15533274523",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-vermelho-15533274523",
+      "supplierProductId": "17868",
+      "title": "Gola Polo Premium Lct - Vermelho - 15533274537",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-vermelho-15533274537",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654.jpeg",
       "sizes": [
-        "GG"
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
       ],
       "retailPrice": "140,00",
       "wholesalePrice": "68,00",
@@ -12342,12 +12384,16 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "17342",
-      "title": "Gola Polo Premium Lct - Vinho - 15533274529",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-vinho-15533274529",
+      "supplierProductId": "17862",
+      "title": "Gola Polo Premium Lct - Vinho - 15533274532",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-vinho-15533274532",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153652-1.jpeg",
       "sizes": [
-        "P"
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
       ],
       "retailPrice": "140,00",
       "wholesalePrice": "68,00",
@@ -12361,7 +12407,6 @@
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-amarelo-golapolorl000013",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212446-1.jpeg",
       "sizes": [
-        "P",
         "M",
         "GG"
       ],
@@ -12393,6 +12438,7 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212449.jpeg",
       "sizes": [
         "P",
+        "M",
         "GG",
         "XXG"
       ],
@@ -12478,7 +12524,6 @@
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-marrom-golapolorl00009",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212449-2.jpeg",
       "sizes": [
-        "P",
         "M",
         "G",
         "GG",
@@ -12526,34 +12571,6 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "17559",
-      "title": "Gola Polo Premium RL - Verde - golapolorl00015",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-verde-golapolorl00015",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212447-1.jpeg",
-      "sizes": [
-        "GG"
-      ],
-      "retailPrice": "140,00",
-      "wholesalePrice": "68,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-      "brandLabel": "Ralph Lauren",
-      "collection": "gola-polo"
-    },
-    {
-      "supplierProductId": "14881",
-      "title": "Gola Polo Premium RL - Vermelho - 801118080",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-vermelho-801118080",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/img-1860.JPEG",
-      "sizes": [
-        "M"
-      ],
-      "retailPrice": "140,00",
-      "wholesalePrice": "68,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-      "brandLabel": "Ralph Lauren",
-      "collection": "gola-polo"
-    },
-    {
       "supplierProductId": "17475",
       "title": "Gola Polo Premium RL - Vermelho - 801118088",
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-vermelho-801118088",
@@ -12571,28 +12588,13 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "14884",
-      "title": "Gola Polo Premium RL - Vinho - 801118083",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-vinho-801118083",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/img-1863.JPEG",
-      "sizes": [
-        "M",
-        "G",
-        "GG"
-      ],
-      "retailPrice": "140,00",
-      "wholesalePrice": "68,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-      "brandLabel": "Ralph Lauren",
-      "collection": "gola-polo"
-    },
-    {
       "supplierProductId": "17555",
       "title": "Gola Polo Premium RL - Vinho - golapolorl0000011",
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-vinho-golapolorl0000011",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/ralph/whatsapp-image-2026-11-23-at-212448-1.jpeg",
       "sizes": [
-        "P"
+        "P",
+        "XXG"
       ],
       "retailPrice": "140,00",
       "wholesalePrice": "68,00",
@@ -12735,13 +12737,12 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "17693",
-      "title": "Gola Polo Premium XE - Vinho - goolapoloxe000083",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-vinho-goolapoloxe000083",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/tommy/whatsapp-image-2025-07-04-at-142425-1.jpeg",
+      "supplierProductId": "17694",
+      "title": "Gola Polo Premium XE - Vermelho - golapoloxe000084",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-vermelho-golapoloxe000084",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/tommy/whatsapp-image-2026-08-20-at-155250-2.jpeg",
       "sizes": [
-        "P",
-        "GG"
+        "G"
       ],
       "retailPrice": "140,00",
       "wholesalePrice": "68,00",
@@ -12750,14 +12751,13 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "17333",
-      "title": "Gola Polo Premium XE - vermelho - GolapoloXEziper0...",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-vermelho-golapoloxeziper0001",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/tommy/whatsapp-image-2026-11-02-at-153654-4.jpeg",
+      "supplierProductId": "17693",
+      "title": "Gola Polo Premium XE - Vinho - goolapoloxe000083",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-vinho-goolapoloxe000083",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/tommy/whatsapp-image-2025-07-04-at-142425-1.jpeg",
       "sizes": [
         "P",
-        "M",
-        "XXG"
+        "GG"
       ],
       "retailPrice": "140,00",
       "wholesalePrice": "68,00",
