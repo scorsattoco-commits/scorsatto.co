@@ -1,0 +1,157 @@
+{
+  "generatedAt": "2026-12-08T22:03:18Z",
+  "apply": true,
+  "checked": 372,
+  "changed": 9,
+  "succeeded": 369,
+  "failureCount": 3,
+  "failureRate": 0.8,
+  "health": "attention",
+  "failures": [
+    {
+      "id": "scp-15858",
+      "url": "https://www.catalogopoa.com.br/camiseta-algodao-egipcio-xe-branco-algegipxe0002",
+      "failureType": "request-error",
+      "reason": "The read operation timed out"
+    },
+    {
+      "id": "scp-16119",
+      "url": "https://www.catalogopoa.com.br/moletom-s-capuz-xe-bege-molsemxe00034",
+      "failureType": "request-error",
+      "reason": "The read operation timed out"
+    },
+    {
+      "id": "scp-13883",
+      "url": "https://www.catalogopoa.com.br/camisa-social-oxford-rl-marrom-302902123",
+      "failureType": "request-error",
+      "reason": "The read operation timed out"
+    }
+  ],
+  "changes": [
+    {
+      "id": "scp-15839",
+      "name": "Camiseta Supima - Preto",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-preto-supimarl00003",
+      "oldSizes": [
+        "GG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17418",
+      "name": "Camiseta SUPIMA LCT - Vermelho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-vermelho-supimalct000",
+      "oldSizes": [
+        "XXG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17416",
+      "name": "Camiseta SUPIMA LCT - Branco",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-branco-supimalct0003",
+      "oldSizes": [
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17413",
+      "name": "Camiseta SUPIMA RL - Preto",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-pre-supimarl000015",
+      "oldSizes": [
+        "XXG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17411",
+      "name": "Camiseta SUPIMA RL - Vermelho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-vermelho-supimarl000013",
+      "oldSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17410",
+      "name": "Camiseta SUPIMA RL - Azul marinho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-azul-marinho-supimarl000012",
+      "oldSizes": [
+        "GG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16711",
+      "name": "Gola Polo Premium XE 381196 - Bege",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-bege-381193",
+      "oldSizes": [
+        "M"
+      ],
+      "newSizes": [
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17451",
+      "name": "Camiseta SUPIMA TOMMY - Branco",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-branco-supimaxe00033",
+      "oldSizes": [
+        "XXG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16957",
+      "name": "Calça Sarja XE - Gelo",
+      "url": "https://www.catalogopoa.com.br/calca-sarja-xe-gel-calcasarjaxe0009",
+      "oldSizes": [
+        "40",
+        "44",
+        "46"
+      ],
+      "newSizes": [
+        "40",
+        "44"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
