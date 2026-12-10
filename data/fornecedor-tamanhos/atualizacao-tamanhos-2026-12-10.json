@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2026-12-10T01:00:37Z",
+  "apply": true,
+  "checked": 372,
+  "changed": 8,
+  "succeeded": 372,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "team-17161",
+      "name": "Mauricinho Linho ESPECIAL RL - Cinza",
+      "url": "https://www.catalogopoa.com.br/mauricinho-linho-especial-rl-cinza-linhorl005",
+      "oldSizes": [
+        "P",
+        "M"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16950",
+      "name": "Tactel Importado Arm Elastano - Marrom",
+      "url": "https://www.catalogopoa.com.br/tactel-importado-arm-elastano-marrom-tactelarm01",
+      "oldSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17507",
+      "name": "Bermuda Tactel Poliamida - Marrom",
+      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-marrom-bermtacpolirl00005",
+      "oldSizes": [],
+      "newSizes": [
+        "M",
+        "G",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17296",
+      "name": "POLO - Bege-claro",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-bege-claro-3811105",
+      "oldSizes": [
+        "P",
+        "XXG"
+      ],
+      "newSizes": [],
+      "availabilityState": "removed",
+      "evidence": "http-404",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17500",
+      "name": "Bermuda Tactel Poliamida - Preto",
+      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-preto-bermtacpolirl00001",
+      "oldSizes": [
+        "M",
+        "G"
+      ],
+      "newSizes": [
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17295",
+      "name": "POLO - Branco",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-branco-3811104",
+      "oldSizes": [
+        "P"
+      ],
+      "newSizes": [],
+      "availabilityState": "removed",
+      "evidence": "http-404",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17293",
+      "name": "POLO - Azul",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-azul-3811102",
+      "oldSizes": [
+        "P",
+        "XXG"
+      ],
+      "newSizes": [],
+      "availabilityState": "removed",
+      "evidence": "http-404",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16987",
+      "name": "Bermuda Sarja RL - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/bermuda-sarja-rl-azul-marinho-1043",
+      "oldSizes": [
+        "42",
+        "48"
+      ],
+      "newSizes": [
+        "48"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
