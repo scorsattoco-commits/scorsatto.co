@@ -1,0 +1,106 @@
+{
+  "generatedAt": "2026-12-12T03:32:46Z",
+  "apply": true,
+  "checked": 372,
+  "changed": 6,
+  "succeeded": 372,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "team-17409",
+      "name": "Camiseta SUPIMA RL - Marrom",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-marrom-supimarl000011",
+      "oldSizes": [
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "M",
+        "G",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17157",
+      "name": "Mauricinho Linho ESPECIAL RL - Marrom escuro",
+      "url": "https://www.catalogopoa.com.br/mauricinho-linho-especial-rl-marrom-linhorl001",
+      "oldSizes": [
+        "P",
+        "M"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16981",
+      "name": "Bermuda Sarja RL - Cinza claro",
+      "url": "https://www.catalogopoa.com.br/bermuda-sarja-rl-cinza-claro-1037",
+      "oldSizes": [
+        "38",
+        "46"
+      ],
+      "newSizes": [
+        "38"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17506",
+      "name": "Bermuda Tactel Poliamida - Branco",
+      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-branco-bermtacpolirl00004",
+      "oldSizes": [
+        "M",
+        "G"
+      ],
+      "newSizes": [
+        "G"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17532",
+      "name": "Camiseta SUPIMA - Preto",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-preto-supimaxe00044",
+      "oldSizes": [
+        "P"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17531",
+      "name": "Camiseta SUPIMA - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-azul-marinho-supimaxe00043",
+      "oldSizes": [
+        "P",
+        "M",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
