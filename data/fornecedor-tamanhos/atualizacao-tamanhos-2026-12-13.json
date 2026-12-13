@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-12-13T02:09:17Z",
+  "apply": true,
+  "checked": 372,
+  "changed": 2,
+  "succeeded": 372,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "scp-15709",
+      "name": "Calca Sarja - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/calca-sarja-rl-azul-marinho-404018066",
+      "oldSizes": [
+        "40",
+        "44"
+      ],
+      "newSizes": [
+        "40"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16712",
+      "name": "Gola Polo Premium XE 381196 - Marrom-escuro",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-marrom-escuro-381194",
+      "oldSizes": [
+        "XXG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    }
+  ]
+}
