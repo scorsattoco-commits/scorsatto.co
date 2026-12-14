@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-14T02:04:53Z",
+  "apply": true,
+  "checked": 372,
+  "changed": 2,
+  "succeeded": 372,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "scp-16612",
+      "name": "Camiseta Pima Jersey - Bege",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-lct-be-jerseylct00010",
+      "oldSizes": [
+        "P",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17507",
+      "name": "Bermuda Tactel Poliamida - Marrom",
+      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-marrom-bermtacpolirl00005",
+      "oldSizes": [
+        "M",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "M",
+        "G"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
