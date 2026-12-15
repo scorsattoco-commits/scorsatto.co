@@ -1,0 +1,245 @@
+{
+  "generatedAt": "2026-12-15T07:50:59Z",
+  "apply": true,
+  "checked": 372,
+  "changed": 16,
+  "succeeded": 372,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "scp-15839",
+      "name": "Camiseta Supima - Preto",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-preto-supimarl00003",
+      "oldSizes": [],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "scp-12464",
+      "name": "Calça Sarja - Marrom",
+      "url": "https://www.catalogopoa.com.br/calca-sarja-rl-marrom-404018054",
+      "oldSizes": [
+        "38",
+        "40"
+      ],
+      "newSizes": [
+        "38"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17349",
+      "name": "Camisa Social XE OXFORD - Rosa claro",
+      "url": "https://www.catalogopoa.com.br/camisa-social-xe-oxford-rosa-claro-camisasocialxe00031",
+      "oldSizes": [
+        "P",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17416",
+      "name": "Camiseta SUPIMA LCT - Branco",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-branco-supimalct0003",
+      "oldSizes": [
+        "XXG"
+      ],
+      "newSizes": [
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17413",
+      "name": "Camiseta SUPIMA RL - Preto",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-pre-supimarl000015",
+      "oldSizes": [],
+      "newSizes": [
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17418",
+      "name": "Camiseta SUPIMA LCT - Vermelho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-vermelho-supimalct000",
+      "oldSizes": [],
+      "newSizes": [
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17410",
+      "name": "Camiseta SUPIMA RL - Azul marinho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-azul-marinho-supimarl000012",
+      "oldSizes": [],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17411",
+      "name": "Camiseta SUPIMA RL - Vermelho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-vermelho-supimarl000013",
+      "oldSizes": [
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17402",
+      "name": "Mauricinho de praia XE - Preto",
+      "url": "https://www.catalogopoa.com.br/mauricinho-de-praia-xe-preto-tactelnacionalxe0007",
+      "oldSizes": [
+        "GG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17401",
+      "name": "Mauricinho de praia XE - Cinza escuro",
+      "url": "https://www.catalogopoa.com.br/mauricinho-de-praia-xe-cinza-escuro-tactelnacionalxe0006",
+      "oldSizes": [
+        "GG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16951",
+      "name": "Tactel Importado Arm Elastano - Cinza",
+      "url": "https://www.catalogopoa.com.br/tactel-importado-arm-elastano-cinza-tactelarm02",
+      "oldSizes": [
+        "P",
+        "G"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17455",
+      "name": "Camiseta SUPIMA TOMMY - Marrom",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-marrom-supimaxe00037",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17451",
+      "name": "Camiseta SUPIMA TOMMY - Branco",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-branco-supimaxe00033",
+      "oldSizes": [],
+      "newSizes": [
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16959",
+      "name": "Calça Sarja XE - Bege",
+      "url": "https://www.catalogopoa.com.br/calca-sarja-xe-bege-calcasarjaxe00011",
+      "oldSizes": [
+        "40",
+        "44",
+        "46",
+        "48"
+      ],
+      "newSizes": [
+        "40",
+        "46",
+        "48"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16957",
+      "name": "Calça Sarja XE - Gelo",
+      "url": "https://www.catalogopoa.com.br/calca-sarja-xe-gel-calcasarjaxe0009",
+      "oldSizes": [
+        "40",
+        "44"
+      ],
+      "newSizes": [
+        "40"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17505",
+      "name": "Bermuda Tactel Poliamida - Verde",
+      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-verde-bermtacpolirl00003",
+      "oldSizes": [],
+      "newSizes": [
+        "G"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
