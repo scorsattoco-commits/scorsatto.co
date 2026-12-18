@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T16:51:45Z",
+  "generatedAt": "2026-12-18T22:54:00Z",
   "apply": true,
   "checked": 435,
-  "changed": 10,
+  "changed": 7,
   "succeeded": 435,
   "failureCount": 0,
   "failureRate": 0.0,
@@ -10,96 +10,30 @@
   "failures": [],
   "changes": [
     {
-      "id": "scp-14887",
-      "name": "Gola Polo Premium - Azul Marinho",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-azul-marinho-801118086",
+      "id": "scp-16275",
+      "name": "Gola Polo Premium - Cinza Claro",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-ci-15533274588",
       "oldSizes": [
-        "M"
-      ],
-      "newSizes": [],
-      "availabilityState": "sold_out",
-      "evidence": "explicit-sold-out-message",
-      "confirmedReads": 2
-    },
-    {
-      "id": "scp-16603",
-      "name": "Calça Sarja - Marrom",
-      "url": "https://www.catalogopoa.com.br/calca-sarja-rl-marrom-claro-404018080",
-      "oldSizes": [
-        "38",
-        "44",
-        "48"
-      ],
-      "newSizes": [
-        "44",
-        "48"
-      ],
-      "availabilityState": "available",
-      "evidence": "size-options",
-      "confirmedReads": 2
-    },
-    {
-      "id": "scp-16604",
-      "name": "Calça Sarja - Azul Marinho",
-      "url": "https://www.catalogopoa.com.br/calca-sarja-rl-azul-marinho-404018082",
-      "oldSizes": [
-        "38"
-      ],
-      "newSizes": [
-        "48"
-      ],
-      "availabilityState": "available",
-      "evidence": "size-options",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17409",
-      "name": "Camiseta SUPIMA RL - Marrom",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-marrom-supimarl000011",
-      "oldSizes": [
-        "M",
-        "G",
+        "P",
         "XXG"
       ],
       "newSizes": [
-        "M",
-        "XXG"
+        "P"
       ],
       "availabilityState": "available",
       "evidence": "size-options",
       "confirmedReads": 2
     },
     {
-      "id": "team-17168",
-      "name": "Camiseta TEXTURIZADA RL - Azul Marinho",
-      "url": "https://www.catalogopoa.com.br/camiseta-texturizada-rl-azul-marinho-texturizadarl0007",
+      "id": "team-17414",
+      "name": "Camiseta SUPIMA LCT - Azul bebe",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-azul-bebe-supimalct0001",
       "oldSizes": [
-        "P",
         "M",
-        "GG"
-      ],
-      "newSizes": [
-        "P",
-        "GG"
-      ],
-      "availabilityState": "available",
-      "evidence": "size-options",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17454",
-      "name": "Camiseta SUPIMA TOMMY - Bege",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-bege-supimaxe00036",
-      "oldSizes": [
-        "P",
-        "M",
-        "G",
         "GG",
         "XXG"
       ],
       "newSizes": [
-        "P",
-        "M",
         "GG",
         "XXG"
       ],
@@ -108,40 +42,9 @@
       "confirmedReads": 2
     },
     {
-      "id": "team-17452",
-      "name": "Camiseta SUPIMA TOMMY - Verde",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-verde-supimaxe00034",
-      "oldSizes": [
-        "P",
-        "M",
-        "G",
-        "GG"
-      ],
-      "newSizes": [
-        "P",
-        "G",
-        "GG"
-      ],
-      "availabilityState": "available",
-      "evidence": "size-options",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17500",
-      "name": "Bermuda Tactel Poliamida - Preto",
-      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-preto-bermtacpolirl00001",
-      "oldSizes": [
-        "M"
-      ],
-      "newSizes": [],
-      "availabilityState": "sold_out",
-      "evidence": "explicit-sold-out-message",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17531",
-      "name": "Camiseta SUPIMA - Azul Marinho",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-azul-marinho-supimaxe00043",
+      "id": "team-17469",
+      "name": "Mauricinho Sarja Elastano - Branco",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-lct-elastano-branco-mausarjalct0001",
       "oldSizes": [
         "P",
         "M"
@@ -154,19 +57,72 @@
       "confirmedReads": 2
     },
     {
-      "id": "team-17939",
-      "name": "Camiseta Texturizada - Branco",
-      "url": "https://www.catalogopoa.com.br/camiseta-texturizada-rl-branco-textrlbra",
+      "id": "team-17454",
+      "name": "Camiseta SUPIMA TOMMY - Bege",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-bege-supimaxe00036",
+      "oldSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17531",
+      "name": "Camiseta SUPIMA - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-azul-marinho-supimaxe00043",
+      "oldSizes": [
+        "P"
+      ],
+      "newSizes": [
+        "P",
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17558",
+      "name": "Gola Polo Premium - Azul petróleo",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-azul-petroleo-golapolorl000014",
+      "oldSizes": [
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17707",
+      "name": "Camiseta Pima Jersey - Cinza Chumbo",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-cinza-chumbo-pimajerseyxe00146",
       "oldSizes": [
         "P",
         "M",
         "G",
-        "GG"
+        "GG",
+        "XXG"
       ],
       "newSizes": [
         "P",
-        "G",
-        "GG"
+        "M",
+        "GG",
+        "XXG"
       ],
       "availabilityState": "available",
       "evidence": "size-options",
