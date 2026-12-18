@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:45:14Z",
+  "generatedAt": "2026-12-18T22:45:39Z",
   "categoryCount": 38,
   "discovery": {
     "source": "sitemap",
@@ -280,8 +280,8 @@
       "selectableOnly": true
     }
   ],
-  "scrapedItems": 3972,
-  "candidateCount": 916,
+  "scrapedItems": 3960,
+  "candidateCount": 914,
   "priorityCount": 36,
   "errors": [],
   "siteProductCount": 451,
@@ -4110,24 +4110,6 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "17869",
-      "title": "Gola Polo Premium Lct - Preto - 15533274538",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-preto-15533274538",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153653.jpeg",
-      "sizes": [
-        "P",
-        "M",
-        "G",
-        "GG",
-        "XXG"
-      ],
-      "retailPrice": "140,00",
-      "wholesalePrice": "68,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-      "brandLabel": "Lacoste",
-      "collection": "gola-polo"
-    },
-    {
       "supplierProductId": "17518",
       "title": "Camiseta PIMA JERSEY HB - Bege - jerseyHB0051",
       "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-hb-bege-jerseyhb0051",
@@ -4315,6 +4297,23 @@
       "collection": "gola-polo"
     },
     {
+      "supplierProductId": "17869",
+      "title": "Gola Polo Premium Lct - Preto - 15533274538",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-preto-15533274538",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153653.jpeg",
+      "sizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "retailPrice": "140,00",
+      "wholesalePrice": "68,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+      "brandLabel": "Lacoste",
+      "collection": "gola-polo"
+    },
+    {
       "supplierProductId": "16763",
       "title": "Bermuda Moletom XE - Azul Marinho - BermMolXE0004",
       "url": "https://www.catalogopoa.com.br/bermuda-moletom-xe-azul-marinho-bermmolxe0004",
@@ -4427,22 +4426,6 @@
       "collection": "camisetas"
     },
     {
-      "supplierProductId": "17752",
-      "title": "Camiseta SUPIMA ARM - Preto - SupimaArm000024",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-pret-supimaarm000024",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-12-02-at-114841-2.jpeg",
-      "sizes": [
-        "P",
-        "M",
-        "XXG"
-      ],
-      "retailPrice": "150,00",
-      "wholesalePrice": "60,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Armani Exchange",
-      "collection": "camisetas"
-    },
-    {
       "supplierProductId": "17519",
       "title": "Camiseta PIMA JERSEY HB - Branco - jerseyHB0052",
       "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-hb-branco-jerseyhb0052",
@@ -4505,6 +4488,22 @@
       "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
       "brandLabel": "Tommy Hilfiger",
       "collection": "camisetas"
+    },
+    {
+      "supplierProductId": "15247",
+      "title": "Moletom C/ Capuz ARM Premium - Off white - 9010030...",
+      "url": "https://www.catalogopoa.com.br/moletom-c-capuz-arm-premium-off-white-901003072",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/moletom-2026/com-capuz/armani/whatsapp-image-2026-03-06-at-114423-5.jpeg",
+      "sizes": [
+        "M",
+        "G",
+        "GG"
+      ],
+      "retailPrice": "120,00",
+      "wholesalePrice": "87,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/inverno/casaco-de-moletom",
+      "brandLabel": "Armani Exchange",
+      "collection": "casacos"
     }
   ],
   "candidates": [
@@ -5435,8 +5434,7 @@
       "sizes": [
         "38",
         "40",
-        "42",
-        "44"
+        "42"
       ],
       "retailPrice": "168,00",
       "wholesalePrice": "85,00",
@@ -5967,7 +5965,6 @@
       "url": "https://www.catalogopoa.com.br/bermuda-sarja-xe-preto-bermsarjaxe0009",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/bermuda-sarja/whatsapp-image-2024-08-27-at-134437.jpeg",
       "sizes": [
-        "44",
         "46"
       ],
       "retailPrice": "170,00",
@@ -9395,21 +9392,6 @@
       "collection": "camisetas"
     },
     {
-      "supplierProductId": "17748",
-      "title": "Camiseta SUPIMA ARM - Azul Bebe - SupimaArm000020",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-azul-beb-supimaarm000020",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-12-02-at-114840.jpeg",
-      "sizes": [
-        "M",
-        "G"
-      ],
-      "retailPrice": "150,00",
-      "wholesalePrice": "60,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Armani Exchange",
-      "collection": "camisetas"
-    },
-    {
       "supplierProductId": "17489",
       "title": "Camiseta SUPIMA ARM - Azul Marinho - SupimaArm0000",
       "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-azul-marinho-supimaarm00009",
@@ -9589,7 +9571,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-12-02-at-114841-2.jpeg",
       "sizes": [
         "P",
-        "M",
         "XXG"
       ],
       "retailPrice": "150,00",
@@ -9618,8 +9599,7 @@
       "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-vermelho-supimaarm00010",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-161607.jpeg",
       "sizes": [
-        "P",
-        "M"
+        "P"
       ],
       "retailPrice": "150,00",
       "wholesalePrice": "60,00",
@@ -11439,7 +11419,6 @@
       "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-hb-marrom-jerseyhb0058",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/boss/whatsapp-image-2026-11-19-at-091610-1.jpeg",
       "sizes": [
-        "G",
         "GG"
       ],
       "retailPrice": "120,00",
@@ -12215,8 +12194,7 @@
       "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-lct-verde-cottonlct0069",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/lacoste/whatsapp-image-2026-11-24-at-202341-2.jpeg",
       "sizes": [
-        "P",
-        "M"
+        "P"
       ],
       "retailPrice": "119,00",
       "wholesalePrice": "50,00",
@@ -13710,20 +13688,6 @@
       "collection": "camisetas"
     },
     {
-      "supplierProductId": "17952",
-      "title": "Camiseta Cotton Egípcio XE Básica - Azul marinho -...",
-      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-azul-marinho-cottxe97232",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/tommy/whatsapp-image-2026-11-06-at-163257-3.jpeg",
-      "sizes": [
-        "G"
-      ],
-      "retailPrice": "120,00",
-      "wholesalePrice": "50,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Tommy Hilfiger",
-      "collection": "camisetas"
-    },
-    {
       "supplierProductId": "17961",
       "title": "Camiseta Cotton Egípcio XE Básica - Azul marinho ...",
       "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-xe-basica-azul-marinho-cottxe62",
@@ -15194,8 +15158,7 @@
       "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-vermelho-pimajerseyxe00170",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/tommy/whatsapp-image-2026-12-16-at-163657.jpeg",
       "sizes": [
-        "GG",
-        "XXG"
+        "GG"
       ],
       "retailPrice": "120,00",
       "wholesalePrice": "50,00",
@@ -15553,8 +15516,7 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/texturizada/whatsapp-image-2026-10-22-at-214749-3.jpeg",
       "sizes": [
         "P",
-        "M",
-        "G"
+        "M"
       ],
       "retailPrice": "120,00",
       "wholesalePrice": "55,00",
@@ -17382,7 +17344,6 @@
       "sizes": [
         "P",
         "M",
-        "G",
         "GG",
         "XXG"
       ],
@@ -17448,7 +17409,6 @@
       "sizes": [
         "P",
         "M",
-        "G",
         "GG"
       ],
       "retailPrice": "140,00",
