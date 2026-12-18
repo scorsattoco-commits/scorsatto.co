@@ -2,7 +2,7 @@ name: "SCORSATTO 02 — novas peças para aprovação"
 
 on:
   schedule:
-    - cron: "00 11 * * *" # 08:00 em São Paulo (UTC-3)
+    - cron: "3 11,15,19 * * *" # 08:03, 12:03 e 16:03 em São Paulo
   workflow_dispatch:
 
 permissions:
@@ -21,18 +21,29 @@ jobs:
         with:
           python-version: "3.12"
       - name: Buscar peças alinhadas à curadoria SCORSATTO
+        env:
+          TZ: America/Sao_Paulo
         run: python scripts/scan_supplier_candidates.py
       - name: Agrupar variações da mesma peça
         run: python scripts/group_supplier_candidates.py
       - name: Validar que peças iguais ficam juntas sem misturar modelos
         run: python -m unittest scripts/test_group_supplier_candidates.py -v
       - name: Gerar painel diário para aprovação
+        if: always()
         run: python scripts/generate_cloud_automation_report.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scorsatto-varredura-novidades
+          path: data/fornecedor-varreduras/
+          retention-days: 7
       - name: Publicar relatórios sem alterar o catálogo
+        if: always()
         run: |
           git config user.name "scorsatto-automation[bot]"
           git config user.email "scorsatto-automation[bot]@users.noreply.github.com"
           git add data/fornecedor-varreduras previews/fornecedor-varreduras previews/automacoes/painel-relatorios-diarios.html
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore(automation): relatório diário de novas peças"
+          git pull --rebase
           git push

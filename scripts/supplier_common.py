@@ -5,7 +5,9 @@ import re
 import time
 import unicodedata
 from pathlib import Path
-from urllib.parse import urljoin
+from html.parser import HTMLParser
+from urllib.error import HTTPError
+from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 
@@ -31,6 +33,8 @@ def fetch_text(url, timeout=25, retries=2):
                 return response.read().decode("utf-8", "ignore")
         except Exception as exc:
             last_error = exc
+            if isinstance(exc, HTTPError) and exc.code in (400, 401, 403, 404, 429):
+                raise
             if attempt < retries:
                 time.sleep(1.2 + attempt)
     raise last_error
@@ -187,20 +191,59 @@ def category_terms_from_site(categories):
     return terms
 
 
-def discover_relevant_category_urls(categories=None):
+class SupplierCategoryMenu(HTMLParser):
+    """Read category links from the supplier's public navigation only."""
+    def __init__(self):
+        super().__init__()
+        self.depth = 0
+        self.urls = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "ul" and (self.depth or "categoriesHeader" in attrs.get("class", "").split()):
+            self.depth += 1
+        if tag == "a" and self.depth:
+            url = urljoin("https://www.catalogopoa.com.br/", attrs.get("href", ""))
+            parts = urlsplit(url)
+            if (parts.scheme == "https" and parts.hostname == "www.catalogopoa.com.br"
+                    and parts.path not in ("", "/") and not parts.query and not parts.fragment):
+                self.urls.append(url.rstrip("/"))
+
+    def handle_endtag(self, tag):
+        if tag == "ul" and self.depth:
+            self.depth -= 1
+
+
+def discover_relevant_category_urls(categories=None, discovery=None):
     if categories is None:
         categories, _ = parse_site_taxonomy()
-    xml = fetch_text("https://www.catalogopoa.com.br/sitemap_category.xml")
-    urls = re.findall(r"<loc>(.*?)</loc>", xml)
+    discovery = discovery if discovery is not None else {}
+    discovery.update(source="sitemap", warnings=[])
+    try:
+        xml = fetch_text("https://www.catalogopoa.com.br/sitemap_category.xml")
+        urls = [_html.unescape(url.strip()) for url in re.findall(r"<loc>(.*?)</loc>", xml)]
+    except HTTPError as exc:
+        if exc.code != 404:
+            raise  # Access denials must remain visible, never bypassed.
+        menu = SupplierCategoryMenu()
+        menu.feed(fetch_text("https://www.catalogopoa.com.br/"))
+        urls = menu.urls
+        discovery.update(source="public-category-menu", warnings=["Sitemap de categorias indisponível (HTTP 404); categorias lidas no menu público do fornecedor."])
     allow = category_terms_from_site(categories)
-    deny = ("feminino", "promocao", "promo", "plus", "regata", "tactel", "overs", "tamanhos-especiais")
+    deny = ("feminin", "promocao", "promo", "plus", "regata", "tactel", "overs", "tamanhos-especiais")
     selected = []
     for url in urls:
+        parts = urlsplit(url)
+        if parts.scheme != "https" or parts.hostname != "www.catalogopoa.com.br" or url in selected:
+            continue
         low = url.lower()
         if low.rstrip("/") == "https://www.catalogopoa.com.br/bermudas/bermudatactel":
             selected.append(url)
         elif any(token in low for token in allow) and not any(token in low for token in deny):
             selected.append(url)
+    if not selected:
+        raise RuntimeError("Não foi possível identificar categorias do fornecedor; cobertura não confirmada.")
+    discovery["categoryCount"] = len(selected)
     return selected
 
 
