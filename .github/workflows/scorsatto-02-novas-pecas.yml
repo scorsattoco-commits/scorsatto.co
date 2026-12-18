@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: scorsatto-catalog-write
@@ -38,6 +39,7 @@ jobs:
           path: data/fornecedor-varreduras/
           retention-days: 7
       - name: Publicar relatórios sem alterar o catálogo
+        id: publicacao
         if: always()
         run: |
           git config user.name "scorsatto-automation[bot]"
@@ -46,3 +48,8 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore(automation): relatório diário de novas peças"
           python scripts/publish_automation_reports.py
+      - name: Publicar painel no GitHub Pages
+        if: always() && steps.publicacao.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'
