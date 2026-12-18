@@ -3609,6 +3609,54 @@
       "productUrl": "https://usescorsatto.com.br/#produto-mauricinho-linho-marrom-17724",
       "category": "bermudas",
       "updatedAt": null
+    },
+    {
+      "ref": "17567",
+      "name": "Calça Jeans Skinny - Azul Escuro",
+      "imageUrl": "https://usescorsatto.com.br/generated/catalogo-equipe/17567-250a48d3b7bfdbc7.png",
+      "productUrl": "https://usescorsatto.com.br/#produto-calca-jeans-skinny-azul-escuro-17567",
+      "category": "calcas",
+      "updatedAt": null
+    },
+    {
+      "ref": "17562",
+      "name": "Calça Jeans Skinny - Azul",
+      "imageUrl": "https://usescorsatto.com.br/generated/catalogo-equipe/17562-c4ca3d7ed582362f.png",
+      "productUrl": "https://usescorsatto.com.br/#produto-calca-jeans-skinny-azul-17562",
+      "category": "calcas",
+      "updatedAt": null
+    },
+    {
+      "ref": "17560",
+      "name": "Calça Jeans Skinny - Azul Claro",
+      "imageUrl": "https://usescorsatto.com.br/generated/catalogo-equipe/17560-c3c306370bb20bd8.png",
+      "productUrl": "https://usescorsatto.com.br/#produto-calca-jeans-skinny-azul-claro-17560",
+      "category": "calcas",
+      "updatedAt": null
+    },
+    {
+      "ref": "17561",
+      "name": "Calça Jeans Skinny - Preto",
+      "imageUrl": "https://usescorsatto.com.br/generated/catalogo-equipe/17561-d4ec9d4eade57adc.png",
+      "productUrl": "https://usescorsatto.com.br/#produto-calca-jeans-skinny-preto-17561",
+      "category": "calcas",
+      "updatedAt": null
+    },
+    {
+      "ref": "17931",
+      "name": "Henley Premium - Branco",
+      "imageUrl": "https://usescorsatto.com.br/generated/catalogo-equipe/17931-7f25b55519a14dac.png",
+      "productUrl": "https://usescorsatto.com.br/#produto-henley-premium-branco-17931",
+      "category": "gola-polo",
+      "updatedAt": null
+    },
+    {
+      "ref": "17932",
+      "name": "Henley Premium - Preto",
+      "imageUrl": "https://usescorsatto.com.br/generated/catalogo-equipe/17932-6f4c2aa510cc066a.png",
+      "productUrl": "https://usescorsatto.com.br/#produto-henley-premium-preto-17932",
+      "category": "gola-polo",
+      "updatedAt": null
     }
   ]
 }
