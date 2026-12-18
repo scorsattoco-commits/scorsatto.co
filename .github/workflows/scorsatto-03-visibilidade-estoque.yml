@@ -15,7 +15,7 @@ permissions:
   pages: write
 
 concurrency:
-  group: scorsatto-tamanhos
+  group: scorsatto-catalog-write
   cancel-in-progress: false
 
 jobs:
