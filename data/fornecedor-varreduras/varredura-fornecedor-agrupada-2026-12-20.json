@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T16:05:08Z",
+  "generatedAt": "2026-12-20T22:18:17Z",
   "source": "/home/runner/work/scorsatto.co/scorsatto.co/data/fornecedor-varreduras/varredura-fornecedor-2026-12-20.json",
   "groupCount": 85,
   "highConfidenceGroupCount": 32,
-  "groupedProductCount": 852,
+  "groupedProductCount": 851,
   "individualCount": 38,
   "newFamilyCount": 23,
   "existingFamilyVariationCount": 9,
@@ -210,7 +210,6 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/calcas-jeans-2026/whatsapp-image-2026-11-04-at-114923.jpeg",
           "sizes": [
             "38",
-            "40",
             "44"
           ],
           "retailPrice": "199,00",
@@ -4986,8 +4985,7 @@
           "url": "https://www.catalogopoa.com.br/gola-polo-premium-arm-bege-801003064",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/arm/whatsapp-image-2026-09-02-at-134438-2.jpeg",
           "sizes": [
-            "P",
-            "M"
+            "P"
           ],
           "retailPrice": "170,00",
           "wholesalePrice": "68,00",
@@ -7247,7 +7245,6 @@
           "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-branco-jacare-branco-golapololct62826",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-12-11-at-155643-1.jpeg",
           "sizes": [
-            "P",
             "GG"
           ],
           "retailPrice": "140,00",
@@ -7431,7 +7428,6 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654-2.jpeg",
           "sizes": [
             "P",
-            "M",
             "G",
             "GG",
             "XXG"
@@ -7649,7 +7645,6 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654.jpeg",
           "sizes": [
             "P",
-            "M",
             "GG"
           ],
           "retailPrice": "140,00",
@@ -15294,7 +15289,7 @@
         "P",
         "XXG"
       ],
-      "count": 35,
+      "count": 34,
       "products": [
         {
           "supplierProductId": "12659",
@@ -16239,35 +16234,6 @@
           "groupKey": "armani exchange|camisetas|camiseta cotton egipcio basica|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "13751",
-          "title": "Camiseta Cotton Egípcio Arm Básica - Verde - 10520...",
-          "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-arm-basica-verde-1052030184",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camisetas-armani/whatsapp-image-2025-09-09-at-140802-1.jpeg",
-          "sizes": [
-            "M"
-          ],
-          "retailPrice": "119,00",
-          "wholesalePrice": "50,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-          "brandLabel": "Armani Exchange",
-          "collection": "camisetas",
-          "detectedColor": "Verde",
-          "baseName": "Camiseta Cotton Egipcio Basica",
-          "fingerprint": {
-            "marca": "armani exchange",
-            "categoria": "camisetas",
-            "modelo": "camiseta cotton egipcio basica",
-            "malhaTecido": "tecido-nao-declarado",
-            "estampa": "nao-declarado",
-            "gola": "nao-declarado",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "armani exchange|camisetas|camiseta cotton egipcio basica|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
           "supplierProductId": "11531",
           "title": "Camiseta Cotton Egípcio Arm Básica - Vermelho - 10...",
           "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-arm-basica-vermelho-105203099",
@@ -17044,7 +17010,6 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/armani/whatsapp-image-2026-12-15-at-213246-3.jpeg",
           "sizes": [
             "P",
-            "M",
             "G",
             "GG",
             "XXG"
@@ -17277,7 +17242,6 @@
           "sizes": [
             "P",
             "M",
-            "G",
             "GG",
             "XXG"
           ],
@@ -20544,8 +20508,7 @@
           "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-hb-verde-jerseyhb0040",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/boss/whatsapp-image-2026-09-21-at-091836-1.jpeg",
           "sizes": [
-            "P",
-            "GG"
+            "P"
           ],
           "retailPrice": "120,00",
           "wholesalePrice": "50,00",
@@ -21822,7 +21785,6 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/lacoste/whatsapp-image-2026-07-17-at-091821-1.jpeg",
           "sizes": [
             "M",
-            "G",
             "GG"
           ],
           "retailPrice": "119,00",
@@ -28356,7 +28318,6 @@
           "url": "https://www.catalogopoa.com.br/gola-henley-premium-hb-preto-golahenleypret000",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-henley/whatsapp-image-2026-12-11-at-155643.jpeg",
           "sizes": [
-            "M",
             "GG"
           ],
           "retailPrice": "140,00",

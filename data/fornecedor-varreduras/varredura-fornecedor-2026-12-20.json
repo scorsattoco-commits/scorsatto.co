@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:05:08Z",
+  "generatedAt": "2026-12-20T22:18:17Z",
   "categoryCount": 38,
   "discovery": {
     "source": "sitemap",
@@ -280,8 +280,8 @@
       "selectableOnly": true
     }
   ],
-  "scrapedItems": 3841,
-  "candidateCount": 894,
+  "scrapedItems": 3839,
+  "candidateCount": 893,
   "priorityCount": 36,
   "errors": [],
   "siteProductCount": 451,
@@ -3912,24 +3912,6 @@
       "collection": "camisa-social"
     },
     {
-      "supplierProductId": "18005",
-      "title": "Camiseta PIMA JERSEY ARM - Preto - jerseyARM00036",
-      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-arm-preto-jerseyarm00036",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/armani/whatsapp-image-2026-12-15-at-213246-3.jpeg",
-      "sizes": [
-        "P",
-        "M",
-        "G",
-        "GG",
-        "XXG"
-      ],
-      "retailPrice": "120,00",
-      "wholesalePrice": "50,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Armani Exchange",
-      "collection": "camisetas"
-    },
-    {
       "supplierProductId": "18013",
       "title": "Camiseta PIMA JERSEY XE - Marrom Claro - pimajers...",
       "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-marrom-claro-pimajerseyxe00173",
@@ -4002,24 +3984,6 @@
       "collection": "gola-polo"
     },
     {
-      "supplierProductId": "17871",
-      "title": "Gola Polo Premium Lct - Off white - 15533274540",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-off-white-15533274540",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654-2.jpeg",
-      "sizes": [
-        "P",
-        "M",
-        "G",
-        "GG",
-        "XXG"
-      ],
-      "retailPrice": "140,00",
-      "wholesalePrice": "68,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
-      "brandLabel": "Lacoste",
-      "collection": "gola-polo"
-    },
-    {
       "supplierProductId": "18006",
       "title": "Camiseta PIMA JERSEY ARM - Azul marinho - jerseyAR...",
       "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-arm-azul-marinho-jerseyarm00037",
@@ -4041,6 +4005,23 @@
       "title": "Camiseta PIMA JERSEY ARM - Branco - jerseyARM0003",
       "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-arm-branco-jerseyarm00034",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/armani/whatsapp-image-2026-12-15-at-213246.jpeg",
+      "sizes": [
+        "P",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "retailPrice": "120,00",
+      "wholesalePrice": "50,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+      "brandLabel": "Armani Exchange",
+      "collection": "camisetas"
+    },
+    {
+      "supplierProductId": "18005",
+      "title": "Camiseta PIMA JERSEY ARM - Preto - jerseyARM00036",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-arm-preto-jerseyarm00036",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/armani/whatsapp-image-2026-12-15-at-213246-3.jpeg",
       "sizes": [
         "P",
         "G",
@@ -4261,6 +4242,23 @@
       "supplierProductId": "17337",
       "title": "Gola Polo Premium Lct - Off white - 15533274524",
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-off-white-15533274524",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654-2.jpeg",
+      "sizes": [
+        "P",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "retailPrice": "140,00",
+      "wholesalePrice": "68,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/gola-polo",
+      "brandLabel": "Lacoste",
+      "collection": "gola-polo"
+    },
+    {
+      "supplierProductId": "17871",
+      "title": "Gola Polo Premium Lct - Off white - 15533274540",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-off-white-15533274540",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654-2.jpeg",
       "sizes": [
         "P",
@@ -5831,8 +5829,7 @@
       "url": "https://www.catalogopoa.com.br/bermuda-poliamida-xe-elastano-preto-bermpoliamidaxe0006",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/bermuda-poliamida/whatsapp-image-2026-12-15-at-213248-2.jpeg",
       "sizes": [
-        "P",
-        "M"
+        "P"
       ],
       "retailPrice": "120,00",
       "wholesalePrice": "60,00",
@@ -6154,7 +6151,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/calcas-jeans-2026/whatsapp-image-2026-11-04-at-114923.jpeg",
       "sizes": [
         "38",
-        "40",
         "44"
       ],
       "retailPrice": "199,00",
@@ -8410,20 +8406,6 @@
       "collection": "camisetas"
     },
     {
-      "supplierProductId": "13751",
-      "title": "Camiseta Cotton Egípcio Arm Básica - Verde - 10520...",
-      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-arm-basica-verde-1052030184",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camisetas-armani/whatsapp-image-2025-09-09-at-140802-1.jpeg",
-      "sizes": [
-        "M"
-      ],
-      "retailPrice": "119,00",
-      "wholesalePrice": "50,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Armani Exchange",
-      "collection": "camisetas"
-    },
-    {
       "supplierProductId": "11531",
       "title": "Camiseta Cotton Egípcio Arm Básica - Vermelho - 10...",
       "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-arm-basica-vermelho-105203099",
@@ -9289,7 +9271,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/armani/whatsapp-image-2026-12-15-at-213246-3.jpeg",
       "sizes": [
         "P",
-        "M",
         "G",
         "GG",
         "XXG"
@@ -9432,7 +9413,6 @@
       "sizes": [
         "P",
         "M",
-        "G",
         "GG",
         "XXG"
       ],
@@ -11341,8 +11321,7 @@
       "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-hb-verde-jerseyhb0040",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-jersey/boss/whatsapp-image-2026-09-21-at-091836-1.jpeg",
       "sizes": [
-        "P",
-        "GG"
+        "P"
       ],
       "retailPrice": "120,00",
       "wholesalePrice": "50,00",
@@ -11909,7 +11888,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/lacoste/whatsapp-image-2026-07-17-at-091821-1.jpeg",
       "sizes": [
         "M",
-        "G",
         "GG"
       ],
       "retailPrice": "119,00",
@@ -15738,8 +15716,7 @@
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-arm-bege-801003064",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/arm/whatsapp-image-2026-09-02-at-134438-2.jpeg",
       "sizes": [
-        "P",
-        "M"
+        "P"
       ],
       "retailPrice": "170,00",
       "wholesalePrice": "68,00",
@@ -15960,7 +15937,6 @@
       "url": "https://www.catalogopoa.com.br/gola-henley-premium-hb-preto-golahenleypret000",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-henley/whatsapp-image-2026-12-11-at-155643.jpeg",
       "sizes": [
-        "M",
         "GG"
       ],
       "retailPrice": "140,00",
@@ -16906,7 +16882,6 @@
       "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-branco-jacare-branco-golapololct62826",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-12-11-at-155643-1.jpeg",
       "sizes": [
-        "P",
         "GG"
       ],
       "retailPrice": "140,00",
@@ -16985,7 +16960,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654-2.jpeg",
       "sizes": [
         "P",
-        "M",
         "G",
         "GG",
         "XXG"
@@ -17083,7 +17057,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/gola-polo/lct/whatsapp-image-2026-11-02-at-153654.jpeg",
       "sizes": [
         "P",
-        "M",
         "GG"
       ],
       "retailPrice": "140,00",
