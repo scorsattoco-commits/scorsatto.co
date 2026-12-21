@@ -1,0 +1,369 @@
+{
+  "generatedAt": "2026-12-21T20:20:32Z",
+  "apply": true,
+  "checked": 435,
+  "changed": 20,
+  "succeeded": 435,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "team-17347",
+      "name": "Camisa Social XE OXFORD - Azul",
+      "url": "https://www.catalogopoa.com.br/camisa-social-xe-oxford-azul-camisasocialxe00029",
+      "oldSizes": [
+        "P",
+        "M",
+        "G"
+      ],
+      "newSizes": [
+        "P",
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17345",
+      "name": "Camisa Social XE OXFORD - Preto",
+      "url": "https://www.catalogopoa.com.br/camisa-social-xe-oxford-preto-camisasocialxe00027",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17415",
+      "name": "Camiseta SUPIMA LCT - Azul Royal",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-azul-royal-supimalct0002",
+      "oldSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17409",
+      "name": "Camiseta SUPIMA RL - Marrom",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-marrom-supimarl000011",
+      "oldSizes": [
+        "M",
+        "XXG"
+      ],
+      "newSizes": [
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17167",
+      "name": "Camiseta TEXTURIZADA RL - Branco",
+      "url": "https://www.catalogopoa.com.br/camiseta-texturizada-rl-branc-texturizadarl0006",
+      "oldSizes": [
+        "P",
+        "GG"
+      ],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17370",
+      "name": "Bermuda Moletom RL - Creme",
+      "url": "https://www.catalogopoa.com.br/bermuda-moletom-rl-creme-bermmolrl0002",
+      "oldSizes": [
+        "M",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "G",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16970",
+      "name": "TRICOLINE - Cinza",
+      "url": "https://www.catalogopoa.com.br/camisa-social-lct-tricoline-cinza-camisasociallct0002",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17454",
+      "name": "Camiseta SUPIMA TOMMY - Bege",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-bege-supimaxe00036",
+      "oldSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17455",
+      "name": "Camiseta SUPIMA TOMMY - Marrom",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-marrom-supimaxe00037",
+      "oldSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17528",
+      "name": "Camiseta SUPIMA - Azul bebe",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-azul-bebe-supimaxe00040",
+      "oldSizes": [
+        "P",
+        "GG"
+      ],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17550",
+      "name": "Gola Polo Premium - Branco",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-branco-golapolorl",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17713",
+      "name": "Camiseta Pima Jersey - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-azul-marinho-pimajerseyxe00152",
+      "oldSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17696",
+      "name": "Gola Polo Premium - Cinza Claro",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-cinza-claro-golapolo0000084",
+      "oldSizes": [
+        "P",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17692",
+      "name": "Gola Polo Premium - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-azul-marinho-golapoloxe000082",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17880",
+      "name": "Mauricinho Sarja - Cinza",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-xe-cinza-mausarjaxe187697",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17879",
+      "name": "Mauricinho Sarja - Preto",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-xe-preto-mausarjaxe187696",
+      "oldSizes": [
+        "P",
+        "M",
+        "G"
+      ],
+      "newSizes": [
+        "P",
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17876",
+      "name": "Mauricinho Sarja - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-xe-azul-marinho-mausarjaxe187693",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17890",
+      "name": "Gola Polo Premium - Bege claro",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-bege-claro-poloxe00004",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17727",
+      "name": "Mauricinho Linho - branco",
+      "url": "https://www.catalogopoa.com.br/mauricinho-linho-xe-branco-bermlinhoxe00010",
+      "oldSizes": [
+        "M"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17725",
+      "name": "Mauricinho Linho - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/mauricinho-linho-xe-azul-marinho-bermlinhoxe0008",
+      "oldSizes": [
+        "M",
+        "G",
+        "GG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    }
+  ]
+}
