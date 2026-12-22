@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:58:23Z",
+  "generatedAt": "2026-12-22T23:49:12Z",
   "source": "/home/runner/work/scorsatto.co/scorsatto.co/data/fornecedor-varreduras/varredura-fornecedor-2026-12-22.json",
   "groupCount": 84,
   "highConfidenceGroupCount": 32,
@@ -3497,7 +3497,6 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/texturizada/whatsapp-image-2026-10-22-at-214748-1.20261027155151.jpeg",
           "sizes": [
             "M",
-            "G",
             "GG"
           ],
           "retailPrice": "120,00",
@@ -20548,10 +20547,10 @@
           "groupKey": "hugo boss|camisetas|camiseta supreme|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "14246",
-          "title": "Camiseta SUPREME HB - Branco - supremeHB0013",
-          "url": "https://www.catalogopoa.com.br/camiseta-supreme-hb-branco-supremehb0013",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-supreme/hugo-boss/whatsapp-image-2025-10-27-at-105752-2.jpeg",
+          "supplierProductId": "14252",
+          "title": "Camiseta SUPREME HB - Branco - supremeHB0018",
+          "url": "https://www.catalogopoa.com.br/camiseta-supreme-hb-branco-supremehb0018",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-supreme/hugo-boss/whatsapp-image-2025-10-27-at-111808.jpeg",
           "sizes": [
             "GG",
             "XXG"
@@ -20578,10 +20577,10 @@
           "groupKey": "hugo boss|camisetas|camiseta supreme|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
         },
         {
-          "supplierProductId": "14252",
-          "title": "Camiseta SUPREME HB - Branco - supremeHB0018",
-          "url": "https://www.catalogopoa.com.br/camiseta-supreme-hb-branco-supremehb0018",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-supreme/hugo-boss/whatsapp-image-2025-10-27-at-111808.jpeg",
+          "supplierProductId": "15074",
+          "title": "Camiseta SUPREME HB - Branco - supremeHB0029",
+          "url": "https://www.catalogopoa.com.br/camiseta-supreme-hb-branco-supremehb0029",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-supreme/hugo-boss/whatsapp-image-2025-10-21-at-141306.jpeg",
           "sizes": [
             "GG",
             "XXG"
