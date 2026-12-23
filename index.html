@@ -2984,7 +2984,7 @@ const CATEGORIES = [{"slug":"todos","label":"Todos"},{"slug":"disponiveis-agora"
     }
 
     function variantColorName(product) {
-      return productGroup(product)?.labels?.[product.slug] || colorFromName(product.name);
+      return productGroup(product)?.labels?.[product.slug] || product.variantLabel || colorFromName(product.name);
     }
 
     function groupedReference(product) {
