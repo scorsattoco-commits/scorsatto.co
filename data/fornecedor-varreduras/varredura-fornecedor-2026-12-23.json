@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:52:34Z",
+  "generatedAt": "2026-12-23T23:45:44Z",
   "categoryCount": 38,
   "discovery": {
     "source": "sitemap",
@@ -297,8 +297,8 @@
       "selectableOnly": true
     }
   ],
-  "scrapedItems": 3756,
-  "candidateCount": 859,
+  "scrapedItems": 3750,
+  "candidateCount": 857,
   "priorityCount": 36,
   "errors": [],
   "siteProductCount": 457,
@@ -5909,7 +5909,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/bermuda-sarja/whatsapp-image-2024-01-19-at-134714.jpeg",
       "sizes": [
         "38",
-        "40",
         "48"
       ],
       "retailPrice": "158,00",
@@ -5924,7 +5923,6 @@
       "url": "https://www.catalogopoa.com.br/bermuda-sarja-xe-azul-bebe-bermsarjaxe0014",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/bermuda-sarja/tommy/whatsapp-image-2025-01-13-at-101420.jpeg",
       "sizes": [
-        "38",
         "46"
       ],
       "retailPrice": "158,00",
@@ -8322,20 +8320,6 @@
       "collection": "camisetas"
     },
     {
-      "supplierProductId": "12047",
-      "title": "Camiseta Cotton Egípcio Arm Básica - Preto - 10520...",
-      "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-arm-basica-preto-1052030113",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camisetas-armani/whatsapp-image-2025-03-14-at-105542-3.jpeg",
-      "sizes": [
-        "M"
-      ],
-      "retailPrice": "119,00",
-      "wholesalePrice": "50,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Armani Exchange",
-      "collection": "camisetas"
-    },
-    {
       "supplierProductId": "13372",
       "title": "Camiseta Cotton Egípcio Arm Básica - Preto - 10520...",
       "url": "https://www.catalogopoa.com.br/camiseta-cotton-egipcio-arm-basica-preto-1052030158",
@@ -10336,7 +10320,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/cotton-egipcio/boss/whatsapp-image-2026-01-12-at-134856-1.jpeg",
       "sizes": [
         "M",
-        "G",
         "GG"
       ],
       "retailPrice": "119,00",
@@ -11471,20 +11454,6 @@
       "title": "Camiseta Algodão Egípcio LCT - - 108118041",
       "url": "https://www.catalogopoa.com.br/camiseta-algodao-egipcio-lct-108118041",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camisetas-lacoste/whatsapp-image-2024-03-09-at-113107.jpeg",
-      "sizes": [
-        "P"
-      ],
-      "retailPrice": "150,00",
-      "wholesalePrice": "70,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Lacoste",
-      "collection": "camisetas"
-    },
-    {
-      "supplierProductId": "15731",
-      "title": "Camiseta Algodão Egípcio LCT - Azul marinho - 1081...",
-      "url": "https://www.catalogopoa.com.br/camiseta-algodao-egipcio-lct-azul-marinh-108118073",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/algodao-egipcio/whatsapp-image-2026-04-13-at-102711.jpeg",
       "sizes": [
         "P"
       ],
