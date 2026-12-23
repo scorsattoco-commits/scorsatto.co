@@ -1,65 +1,24 @@
 {
-  "generatedAt": "2026-12-17T16:46:38Z",
+  "generatedAt": "2026-12-18T02:55:21Z",
   "apply": true,
-  "checked": 372,
-  "changed": 4,
-  "succeeded": 372,
+  "checked": 435,
+  "changed": 1,
+  "succeeded": 435,
   "failureCount": 0,
   "failureRate": 0.0,
   "health": "healthy",
   "failures": [],
   "changes": [
     {
-      "id": "scp-14888",
-      "name": "Gola Polo Premium - Branco",
-      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-brancp-801118087",
-      "oldSizes": [
-        "GG"
-      ],
-      "newSizes": [],
-      "availabilityState": "sold_out",
-      "evidence": "explicit-sold-out-message",
-      "confirmedReads": 2
-    },
-    {
-      "id": "scp-15709",
-      "name": "Calca Sarja - Azul Marinho",
-      "url": "https://www.catalogopoa.com.br/calca-sarja-rl-azul-marinho-404018066",
+      "id": "team-16957",
+      "name": "Calça Sarja XE - Gelo",
+      "url": "https://www.catalogopoa.com.br/calca-sarja-xe-gel-calcasarjaxe0009",
       "oldSizes": [
         "40"
       ],
-      "newSizes": [],
-      "availabilityState": "sold_out",
-      "evidence": "explicit-sold-out-message",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17506",
-      "name": "Bermuda Tactel Poliamida - Branco",
-      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-branco-bermtacpolirl00004",
-      "oldSizes": [
-        "G"
-      ],
       "newSizes": [
-        "M",
-        "G"
-      ],
-      "availabilityState": "available",
-      "evidence": "size-options",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17529",
-      "name": "Camiseta SUPIMA - Verde",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-verde-supimaxe00041",
-      "oldSizes": [
-        "P",
-        "GG"
-      ],
-      "newSizes": [
-        "P",
-        "GG",
-        "XXG"
+        "40",
+        "44"
       ],
       "availabilityState": "available",
       "evidence": "size-options",

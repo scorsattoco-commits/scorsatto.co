@@ -19,7 +19,7 @@ from supplier_common import (
 )
 
 
-def scan_category(url, max_pages=6):
+def scan_category(url, max_pages=60):
     found = []
     seen = set()
     for page in range(1, max_pages + 1):
@@ -37,6 +37,8 @@ def scan_category(url, max_pages=6):
                 seen.add(key)
         if len(found) == before:
             break
+    else:
+        raise RuntimeError(f"Limite de {max_pages} páginas atingido; cobertura da categoria incompleta.")
     return found
 
 
@@ -49,7 +51,7 @@ def option_tags(values, labels=None):
     return "".join(tags)
 
 
-def write_preview(candidates, output_html, categories=None, title="Varredura fornecedor - candidatos para aprovacao"):
+def write_preview(candidates, output_html, categories=None, title="Varredura fornecedor - candidatos para aprovacao", complete=True):
     categories = categories or []
     category_labels = {c.get("collection"): c.get("label") for c in categories if c.get("collection")}
     brand_values = sorted({item.get("brandLabel") or "Sem marca" for item in candidates})
@@ -131,7 +133,7 @@ def write_preview(candidates, output_html, categories=None, title="Varredura for
       <button id="exportSelection" type="button">Exportar selecionadas</button>
     </div>
   </header>
-  <main>{''.join(cards) if cards else '<p>Nenhuma peca nova encontrada nesta varredura.</p>'}</main>
+  <main>{''.join(cards) if cards else ('<p>Nenhuma peça nova encontrada nesta varredura.</p>' if complete else '<p>Leitura incompleta ou bloqueada. Não foi possível confirmar se há novidades. Consulte o relatório de erros.</p>')}</main>
   <section id="exportPanel" class="export-panel">
     <textarea id="exportBox" readonly placeholder="As pecas aprovadas aparecem aqui em JSON para inserir depois da aprovacao."></textarea>
   </section>
@@ -243,14 +245,23 @@ def main():
     site_categories, site_brands = parse_site_taxonomy()
     existing_urls = existing_supplier_urls(products)
     existing_ids = existing_supplier_ids(products)
-    categories = discover_relevant_category_urls(site_categories)
     all_items = []
     errors = []
+    discovery = {}
+    try:
+        categories = discover_relevant_category_urls(site_categories, discovery)
+    except Exception as exc:
+        categories = []
+        errors.append({"category": "discovery", "error": str(exc)})
     for category in categories:
+        print(f"Conferindo categoria: {category}", flush=True)
         try:
-            all_items.extend(scan_category(category))
+            category_items = scan_category(category)
+            all_items.extend(category_items)
+            print(f"Categoria conferida: {len(category_items)} referências", flush=True)
         except Exception as exc:
             errors.append({"category": category, "error": str(exc)})
+            print(f"Categoria pendente: {category} ({exc})", flush=True)
     candidates = []
     seen = set()
     for item in all_items:
@@ -293,6 +304,8 @@ def main():
     payload = {
         "generatedAt": now_iso(),
         "categoryCount": len(categories),
+        "discovery": discovery,
+        "complete": bool(categories and all_items and not errors),
         "siteCategories": site_categories,
         "siteBrands": site_brands,
         "scrapedItems": len(all_items),
@@ -306,8 +319,10 @@ def main():
         "candidates": candidates,
     }
     json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    write_preview(candidates, html_path, categories=site_categories)
+    write_preview(candidates, html_path, categories=site_categories, complete=payload["complete"])
     print(json.dumps({"candidates": len(candidates), "priority": len(priority), "json": str(json_path), "preview": str(html_path), "priorityPreview": str(priority_html_path), "errors": len(errors)}, ensure_ascii=False, indent=2))
+    if not payload["complete"]:
+        raise SystemExit("Leitura incompleta ou bloqueada. Consulte os erros no relatório; ausência de novidades não foi confirmada.")
 
 
 if __name__ == "__main__":

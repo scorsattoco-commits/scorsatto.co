@@ -1,0 +1,183 @@
+{
+  "generatedAt": "2026-12-19T22:19:03Z",
+  "apply": true,
+  "checked": 435,
+  "changed": 11,
+  "succeeded": 435,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "team-17344",
+      "name": "Camisa Social XE OXFORD - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/camisa-social-xe-oxford-azul-mrinho-camisasocialxe00026",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16971",
+      "name": "TRICOLINE - Preto",
+      "url": "https://www.catalogopoa.com.br/camisa-social-lct-tricoline-preto-camisasociallct0003",
+      "oldSizes": [
+        "G"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16969",
+      "name": "TRICOLINE - Azul-marinho",
+      "url": "https://www.catalogopoa.com.br/camisa-social-lct-tricoline-azul-marinho-camisasociallct0001",
+      "oldSizes": [
+        "G"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17452",
+      "name": "Camiseta SUPIMA TOMMY - Verde",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-verde-supimaxe00034",
+      "oldSizes": [
+        "P",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17503",
+      "name": "Bermuda Tactel Poliamida - Bege",
+      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-bege-bermtacpolirl00002",
+      "oldSizes": [
+        "M"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17505",
+      "name": "Bermuda Tactel Poliamida - Verde",
+      "url": "https://www.catalogopoa.com.br/bermuda-tactel-poliamida-rl-elastano-verde-bermtacpolirl00003",
+      "oldSizes": [
+        "G"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17548",
+      "name": "Gola Polo Premium - Preto",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-preto-golapolorl0003",
+      "oldSizes": [
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17692",
+      "name": "Gola Polo Premium - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-azul-marinho-golapoloxe000082",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17875",
+      "name": "Mauricinho Sarja - Azul bebe",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-xe-azul-bebe-mausarjaxe187692",
+      "oldSizes": [
+        "P"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17891",
+      "name": "Gola Polo Premium - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-azul-marinho-poloxe00005",
+      "oldSizes": [
+        "GG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17727",
+      "name": "Mauricinho Linho - branco",
+      "url": "https://www.catalogopoa.com.br/mauricinho-linho-xe-branco-bermlinhoxe00010",
+      "oldSizes": [
+        "M",
+        "G"
+      ],
+      "newSizes": [
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}

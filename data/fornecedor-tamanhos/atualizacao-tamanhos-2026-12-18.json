@@ -1,0 +1,132 @@
+{
+  "generatedAt": "2026-12-18T22:54:00Z",
+  "apply": true,
+  "checked": 435,
+  "changed": 7,
+  "succeeded": 435,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "scp-16275",
+      "name": "Gola Polo Premium - Cinza Claro",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-lct-ci-15533274588",
+      "oldSizes": [
+        "P",
+        "XXG"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17414",
+      "name": "Camiseta SUPIMA LCT - Azul bebe",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-azul-bebe-supimalct0001",
+      "oldSizes": [
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17469",
+      "name": "Mauricinho Sarja Elastano - Branco",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-lct-elastano-branco-mausarjalct0001",
+      "oldSizes": [
+        "P",
+        "M"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17454",
+      "name": "Camiseta SUPIMA TOMMY - Bege",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-bege-supimaxe00036",
+      "oldSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17531",
+      "name": "Camiseta SUPIMA - Azul Marinho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-azul-marinho-supimaxe00043",
+      "oldSizes": [
+        "P"
+      ],
+      "newSizes": [
+        "P",
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17558",
+      "name": "Gola Polo Premium - Azul petróleo",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-azul-petroleo-golapolorl000014",
+      "oldSizes": [
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17707",
+      "name": "Camiseta Pima Jersey - Cinza Chumbo",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-xe-cinza-chumbo-pimajerseyxe00146",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}

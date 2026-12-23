@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-12-22T23:53:54Z",
+  "apply": true,
+  "checked": 435,
+  "changed": 2,
+  "succeeded": 435,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "team-17875",
+      "name": "Mauricinho Sarja - Azul bebe",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-xe-azul-bebe-mausarjaxe187692",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17874",
+      "name": "Mauricinho Sarja - Branco",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-xe-branco-mausarjaxe187691",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
