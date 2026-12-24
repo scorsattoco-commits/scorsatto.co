@@ -1,12 +1,60 @@
 {
-  "generatedAt": "2026-12-24T17:50:03Z",
+  "generatedAt": "2026-12-24T23:36:59Z",
   "apply": true,
   "checked": 441,
-  "changed": 0,
+  "changed": 3,
   "succeeded": 441,
   "failureCount": 0,
   "failureRate": 0.0,
   "health": "healthy",
   "failures": [],
-  "changes": []
+  "changes": [
+    {
+      "id": "team-17411",
+      "name": "Camiseta SUPIMA RL - Vermelho",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-vermelho-supimarl000013",
+      "oldSizes": [
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17551",
+      "name": "Gola Polo Premium - Azul",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-rl-azul-golapolorl00007",
+      "oldSizes": [
+        "P",
+        "GG"
+      ],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17878",
+      "name": "Mauricinho Sarja - Bege",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-xe-bege-mausarjaxe187695",
+      "oldSizes": [
+        "M",
+        "GG"
+      ],
+      "newSizes": [
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
 }
