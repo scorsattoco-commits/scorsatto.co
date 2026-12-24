@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:41:46Z",
+  "generatedAt": "2026-12-24T23:27:16Z",
   "categoryCount": 38,
   "discovery": {
     "source": "sitemap",
@@ -297,8 +297,8 @@
       "selectableOnly": true
     }
   ],
-  "scrapedItems": 3750,
-  "candidateCount": 857,
+  "scrapedItems": 3756,
+  "candidateCount": 858,
   "priorityCount": 36,
   "errors": [],
   "siteProductCount": 457,
@@ -12467,6 +12467,20 @@
       "collection": "camisetas"
     },
     {
+      "supplierProductId": "12314",
+      "title": "Camiseta Nacional Diferenciada RL - Marrom - nacrl...",
+      "url": "https://www.catalogopoa.com.br/camiseta-nacional-diferenciada-rl-marrom-nacrl0004",
+      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camiseta-ralph/whatsapp-image-2025-04-03-at-164427.jpeg",
+      "sizes": [
+        "P"
+      ],
+      "retailPrice": "100,00",
+      "wholesalePrice": "45,00",
+      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+      "brandLabel": "Ralph Lauren",
+      "collection": "camisetas"
+    },
+    {
       "supplierProductId": "7551",
       "title": "Camiseta Organic Cotton RL - Verde - 105002008",
       "url": "https://www.catalogopoa.com.br/camiseta-organic-cotton-rl-verde-10500200",
@@ -12529,6 +12543,7 @@
       "url": "https://www.catalogopoa.com.br/camiseta-supreme-rl-azul-bebe-supremerl0006",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-supreme/ralph/whatsapp-image-2026-02-12-at-114717.jpeg",
       "sizes": [
+        "M",
         "GG"
       ],
       "retailPrice": "102,00",
@@ -14634,7 +14649,6 @@
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/texturizada/whatsapp-image-2026-06-09-at-153425-3.jpeg",
       "sizes": [
         "P",
-        "M",
         "G",
         "GG"
       ],

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T17:41:46Z",
+  "generatedAt": "2026-12-24T23:27:16Z",
   "source": "/home/runner/work/scorsatto.co/scorsatto.co/data/fornecedor-varreduras/varredura-fornecedor-2026-12-24.json",
-  "groupCount": 82,
+  "groupCount": 83,
   "highConfidenceGroupCount": 32,
-  "groupedProductCount": 814,
-  "individualCount": 41,
+  "groupedProductCount": 816,
+  "individualCount": 40,
   "newFamilyCount": 21,
   "existingFamilyVariationCount": 11,
-  "reviewGroupCount": 50,
+  "reviewGroupCount": 51,
   "newOnSite": [],
   "groups": [
     {
@@ -3343,7 +3343,6 @@
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/texturizada/whatsapp-image-2026-06-09-at-153425-3.jpeg",
           "sizes": [
             "P",
-            "M",
             "G",
             "GG"
           ],
@@ -22748,6 +22747,97 @@
       "lane": "revisar"
     },
     {
+      "id": "fornecedor-ralph-lauren-camisetas-camiseta-nacional-diferenciada-tecido-nao-declarado-nao-declarado-n",
+      "groupKey": "ralph lauren|camisetas|camiseta nacional diferenciada|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado",
+      "status": "revisar",
+      "name": "Ralph Lauren - Camiseta Nacional Diferenciada",
+      "brand": "Ralph Lauren",
+      "collection": "camisetas",
+      "baseName": "Camiseta Nacional Diferenciada",
+      "fingerprint": {
+        "marca": "ralph lauren",
+        "categoria": "camisetas",
+        "modelo": "camiseta nacional diferenciada",
+        "malhaTecido": "tecido-nao-declarado",
+        "estampa": "nao-declarado",
+        "gola": "nao-declarado",
+        "fechamento": "nao-declarado",
+        "manga": "nao-declarado",
+        "modelagem": "nao-declarado",
+        "construcao": "nao-declarado"
+      },
+      "groupingRule": "Sugestão por marca, categoria e modelo. Só publicar agrupado após conferir tecido, construção, estampa, bordado e logo lado a lado com a foto real.",
+      "colors": [
+        "Azul Claro",
+        "Marrom"
+      ],
+      "sizes": [
+        "P"
+      ],
+      "count": 2,
+      "products": [
+        {
+          "supplierProductId": "12312",
+          "title": "Camiseta Nacional Diferenciada RL - Azul Claro - n...",
+          "url": "https://www.catalogopoa.com.br/camiseta-nacional-diferenciada-rl-azul-claro-nacrl0002",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camiseta-ralph/whatsapp-image-2025-04-15-at-103403.jpeg",
+          "sizes": [
+            "P"
+          ],
+          "retailPrice": "100,00",
+          "wholesalePrice": "45,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+          "brandLabel": "Ralph Lauren",
+          "collection": "camisetas",
+          "detectedColor": "Azul Claro",
+          "baseName": "Camiseta Nacional Diferenciada",
+          "fingerprint": {
+            "marca": "ralph lauren",
+            "categoria": "camisetas",
+            "modelo": "camiseta nacional diferenciada",
+            "malhaTecido": "tecido-nao-declarado",
+            "estampa": "nao-declarado",
+            "gola": "nao-declarado",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "ralph lauren|camisetas|camiseta nacional diferenciada|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        },
+        {
+          "supplierProductId": "12314",
+          "title": "Camiseta Nacional Diferenciada RL - Marrom - nacrl...",
+          "url": "https://www.catalogopoa.com.br/camiseta-nacional-diferenciada-rl-marrom-nacrl0004",
+          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camiseta-ralph/whatsapp-image-2025-04-03-at-164427.jpeg",
+          "sizes": [
+            "P"
+          ],
+          "retailPrice": "100,00",
+          "wholesalePrice": "45,00",
+          "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
+          "brandLabel": "Ralph Lauren",
+          "collection": "camisetas",
+          "detectedColor": "Marrom",
+          "baseName": "Camiseta Nacional Diferenciada",
+          "fingerprint": {
+            "marca": "ralph lauren",
+            "categoria": "camisetas",
+            "modelo": "camiseta nacional diferenciada",
+            "malhaTecido": "tecido-nao-declarado",
+            "estampa": "nao-declarado",
+            "gola": "nao-declarado",
+            "fechamento": "nao-declarado",
+            "manga": "nao-declarado",
+            "modelagem": "nao-declarado",
+            "construcao": "nao-declarado"
+          },
+          "groupKey": "ralph lauren|camisetas|camiseta nacional diferenciada|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
+        }
+      ],
+      "lane": "revisar"
+    },
+    {
       "id": "fornecedor-ralph-lauren-camisetas-camiseta-organic-cotton-tecido-nao-declarado-nao-declarado-nao-decl",
       "groupKey": "ralph lauren|camisetas|camiseta organic cotton|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado",
       "status": "revisar",
@@ -22864,7 +22954,8 @@
         "Branco"
       ],
       "sizes": [
-        "GG"
+        "GG",
+        "M"
       ],
       "count": 2,
       "products": [
@@ -22874,6 +22965,7 @@
           "url": "https://www.catalogopoa.com.br/camiseta-supreme-rl-azul-bebe-supremerl0006",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/pima-supreme/ralph/whatsapp-image-2026-02-12-at-114717.jpeg",
           "sizes": [
+            "M",
             "GG"
           ],
           "retailPrice": "102,00",
@@ -28129,36 +28221,6 @@
         "construcao": "nao-declarado"
       },
       "groupKey": "ralph lauren|camisetas|camiseta algodao egipcio malhao|algodao egipcio|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado",
-      "lane": "individual"
-    },
-    {
-      "supplierProductId": "12312",
-      "title": "Camiseta Nacional Diferenciada RL - Azul Claro - n...",
-      "url": "https://www.catalogopoa.com.br/camiseta-nacional-diferenciada-rl-azul-claro-nacrl0002",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/camiseta-ralph/whatsapp-image-2025-04-15-at-103403.jpeg",
-      "sizes": [
-        "P"
-      ],
-      "retailPrice": "100,00",
-      "wholesalePrice": "45,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Ralph Lauren",
-      "collection": "camisetas",
-      "detectedColor": "Azul Claro",
-      "baseName": "Camiseta Nacional Diferenciada",
-      "fingerprint": {
-        "marca": "ralph lauren",
-        "categoria": "camisetas",
-        "modelo": "camiseta nacional diferenciada",
-        "malhaTecido": "tecido-nao-declarado",
-        "estampa": "nao-declarado",
-        "gola": "nao-declarado",
-        "fechamento": "nao-declarado",
-        "manga": "nao-declarado",
-        "modelagem": "nao-declarado",
-        "construcao": "nao-declarado"
-      },
-      "groupKey": "ralph lauren|camisetas|camiseta nacional diferenciada|tecido-nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado",
       "lane": "individual"
     },
     {
