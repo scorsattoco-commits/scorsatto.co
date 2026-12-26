@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T16:52:44Z",
+  "generatedAt": "2026-12-26T22:42:49Z",
   "source": "/home/runner/work/scorsatto.co/scorsatto.co/data/fornecedor-varreduras/varredura-fornecedor-2026-12-26.json",
   "groupCount": 83,
   "highConfidenceGroupCount": 32,
-  "groupedProductCount": 812,
+  "groupedProductCount": 811,
   "individualCount": 40,
   "newFamilyCount": 21,
   "existingFamilyVariationCount": 11,
@@ -16746,7 +16746,7 @@
         "P",
         "XXG"
       ],
-      "count": 11,
+      "count": 10,
       "products": [
         {
           "supplierProductId": "17492",
@@ -16910,35 +16910,6 @@
           "title": "Camiseta SUPIMA ARM - Azul Marinho - SupimaArm0000",
           "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-azul-marinho-supimaarm00009",
           "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-161606.jpeg",
-          "sizes": [
-            "P"
-          ],
-          "retailPrice": "150,00",
-          "wholesalePrice": "60,00",
-          "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-          "brandLabel": "Armani Exchange",
-          "collection": "camisetas",
-          "detectedColor": "Azul Marinho",
-          "baseName": "Camiseta Supima",
-          "fingerprint": {
-            "marca": "armani exchange",
-            "categoria": "camisetas",
-            "modelo": "camiseta supima",
-            "malhaTecido": "supima",
-            "estampa": "nao-declarado",
-            "gola": "nao-declarado",
-            "fechamento": "nao-declarado",
-            "manga": "nao-declarado",
-            "modelagem": "nao-declarado",
-            "construcao": "nao-declarado"
-          },
-          "groupKey": "armani exchange|camisetas|camiseta supima|supima|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado|nao-declarado"
-        },
-        {
-          "supplierProductId": "17497",
-          "title": "Camiseta SUPIMA ARM - Azul Marinho - SupimaArm0001",
-          "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-azul-marinho-supimaarm00017",
-          "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-164403-1.jpeg",
           "sizes": [
             "P"
           ],

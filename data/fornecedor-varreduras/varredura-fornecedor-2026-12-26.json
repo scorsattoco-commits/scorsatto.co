@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:52:44Z",
+  "generatedAt": "2026-12-26T22:42:49Z",
   "categoryCount": 38,
   "discovery": {
     "source": "sitemap",
@@ -297,8 +297,8 @@
       "selectableOnly": true
     }
   ],
-  "scrapedItems": 3731,
-  "candidateCount": 854,
+  "scrapedItems": 3727,
+  "candidateCount": 853,
   "priorityCount": 36,
   "errors": [],
   "siteProductCount": 457,
@@ -9247,20 +9247,6 @@
       "title": "Camiseta SUPIMA ARM - Azul Marinho - SupimaArm0000",
       "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-azul-marinho-supimaarm00009",
       "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-161606.jpeg",
-      "sizes": [
-        "P"
-      ],
-      "retailPrice": "150,00",
-      "wholesalePrice": "60,00",
-      "categoryUrl": "https://www.catalogopoa.com.br/camisetas",
-      "brandLabel": "Armani Exchange",
-      "collection": "camisetas"
-    },
-    {
-      "supplierProductId": "17497",
-      "title": "Camiseta SUPIMA ARM - Azul Marinho - SupimaArm0001",
-      "url": "https://www.catalogopoa.com.br/camiseta-supima-arm-azul-marinho-supimaarm00017",
-      "image": "https://img.irroba.com.br/fit-in/250x250/filters:fill(fff):quality(80)/camieeua/catalog/supima/armani/whatsapp-image-2026-11-17-at-164403-1.jpeg",
       "sizes": [
         "P"
       ],
