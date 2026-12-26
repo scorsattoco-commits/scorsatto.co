@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T16:54:38Z",
+  "generatedAt": "2026-12-26T22:52:21Z",
   "apply": true,
   "checked": 441,
-  "changed": 10,
+  "changed": 4,
   "succeeded": 441,
   "failureCount": 0,
   "failureRate": 0.0,
@@ -10,56 +10,15 @@
   "failures": [],
   "changes": [
     {
-      "id": "team-17161",
-      "name": "Mauricinho Linho ESPECIAL RL - Cinza",
-      "url": "https://www.catalogopoa.com.br/mauricinho-linho-especial-rl-cinza-linhorl005",
+      "id": "team-17469",
+      "name": "Mauricinho Sarja Elastano - Branco",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-lct-elastano-branco-mausarjalct0001",
       "oldSizes": [
         "P"
       ],
       "newSizes": [],
       "availabilityState": "sold_out",
       "evidence": "explicit-sold-out-message",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17158",
-      "name": "Mauricinho Linho ESPECIAL RL - Preto",
-      "url": "https://www.catalogopoa.com.br/mauricinho-linho-especial-rl-preto-linhorl002",
-      "oldSizes": [
-        "P"
-      ],
-      "newSizes": [],
-      "availabilityState": "sold_out",
-      "evidence": "explicit-sold-out-message",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17481",
-      "name": "LINHO - Bege",
-      "url": "https://www.catalogopoa.com.br/mauricinho-linho-rl-bege-linhorl00028",
-      "oldSizes": [
-        "G"
-      ],
-      "newSizes": [],
-      "availabilityState": "sold_out",
-      "evidence": "explicit-sold-out-message",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17886",
-      "name": "Mauricinho Sarja - Preto",
-      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-rl-preto-mausarjarl0006",
-      "oldSizes": [
-        "P",
-        "M",
-        "GG"
-      ],
-      "newSizes": [
-        "P",
-        "GG"
-      ],
-      "availabilityState": "available",
-      "evidence": "size-options",
       "confirmedReads": 2
     },
     {
@@ -68,11 +27,11 @@
       "url": "https://www.catalogopoa.com.br/mauricinho-sarja-rl-creme-mausarjarl00001",
       "oldSizes": [
         "P",
-        "M",
         "GG"
       ],
       "newSizes": [
         "P",
+        "M",
         "GG"
       ],
       "availabilityState": "available",
@@ -80,46 +39,20 @@
       "confirmedReads": 2
     },
     {
-      "id": "team-17874",
-      "name": "Mauricinho Sarja - Branco",
-      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-xe-branco-mausarjaxe187691",
+      "id": "team-17886",
+      "name": "Mauricinho Sarja - Preto",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-rl-preto-mausarjarl0006",
       "oldSizes": [
         "P",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
         "M",
-        "G"
-      ],
-      "newSizes": [
-        "P"
-      ],
-      "availabilityState": "available",
-      "evidence": "size-options",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17885",
-      "name": "Mauricinho Sarja - Branco",
-      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-rl-branco-mausarjarl0005",
-      "oldSizes": [
-        "G",
-        "GG"
-      ],
-      "newSizes": [
         "GG"
       ],
       "availabilityState": "available",
       "evidence": "size-options",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17877",
-      "name": "Mauricinho Sarja - Verde",
-      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-xe-verde-mausarjaxe187694",
-      "oldSizes": [
-        "P"
-      ],
-      "newSizes": [],
-      "availabilityState": "sold_out",
-      "evidence": "explicit-sold-out-message",
       "confirmedReads": 2
     },
     {
@@ -127,27 +60,10 @@
       "name": "Mauricinho Linho - Cru",
       "url": "https://www.catalogopoa.com.br/mauricinho-linho-xe-cru-bermlinhoxe0006",
       "oldSizes": [
+        "GG"
+      ],
+      "newSizes": [
         "M",
-        "GG"
-      ],
-      "newSizes": [
-        "GG"
-      ],
-      "availabilityState": "available",
-      "evidence": "size-options",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17939",
-      "name": "Camiseta Texturizada - Branco",
-      "url": "https://www.catalogopoa.com.br/camiseta-texturizada-rl-branco-textrlbra",
-      "oldSizes": [
-        "P",
-        "G",
-        "GG"
-      ],
-      "newSizes": [
-        "G",
         "GG"
       ],
       "availabilityState": "available",
