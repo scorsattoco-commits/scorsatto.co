@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-12-27T17:27:13Z",
+  "apply": true,
+  "checked": 441,
+  "changed": 2,
+  "succeeded": 441,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "team-17469",
+      "name": "Mauricinho Sarja Elastano - Branco",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-lct-elastano-branco-mausarjalct0001",
+      "oldSizes": [],
+      "newSizes": [
+        "P"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17941",
+      "name": "Camiseta Texturizada - Off white",
+      "url": "https://www.catalogopoa.com.br/camiseta-texturizada-rl-off-white-textrloffw",
+      "oldSizes": [
+        "M",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "G",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
