@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:22:05Z",
+  "generatedAt": "2026-12-27T22:52:51Z",
   "categoryCount": 38,
   "discovery": {
     "source": "sitemap",
@@ -297,7 +297,7 @@
       "selectableOnly": true
     }
   ],
-  "scrapedItems": 3731,
+  "scrapedItems": 3729,
   "candidateCount": 854,
   "priorityCount": 36,
   "errors": [],
