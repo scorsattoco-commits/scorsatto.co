@@ -1,0 +1,281 @@
+{
+  "generatedAt": "2026-12-28T21:35:41Z",
+  "apply": true,
+  "checked": 441,
+  "changed": 18,
+  "succeeded": 441,
+  "failureCount": 0,
+  "failureRate": 0.0,
+  "health": "healthy",
+  "failures": [],
+  "changes": [
+    {
+      "id": "scp-14664",
+      "name": "Gola Polo Premium - Cinza",
+      "url": "https://www.catalogopoa.com.br/gola-polo-premium-xe-cinza-poloxe0003",
+      "oldSizes": [
+        "P"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "scp-16616",
+      "name": "Camiseta Pima Jersey - Verde",
+      "url": "https://www.catalogopoa.com.br/camiseta-pima-jersey-lct-verde-jerseylct00014",
+      "oldSizes": [
+        "P"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17415",
+      "name": "Camiseta SUPIMA LCT - Azul Royal",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-azul-royal-supimalct0002",
+      "oldSizes": [
+        "P",
+        "M",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17416",
+      "name": "Camiseta SUPIMA LCT - Branco",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-lct-branco-supimalct0003",
+      "oldSizes": [
+        "G"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-16970",
+      "name": "TRICOLINE - Cinza",
+      "url": "https://www.catalogopoa.com.br/camisa-social-lct-tricoline-cinza-camisasociallct0002",
+      "oldSizes": [
+        "P",
+        "G",
+        "GG",
+        "XXG"
+      ],
+      "newSizes": [
+        "P",
+        "GG",
+        "XXG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17198",
+      "name": "Mauricinho Sarja ARA - Creme",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-ara-cre-mauara0019",
+      "oldSizes": [
+        "M"
+      ],
+      "newSizes": [
+        "G"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17196",
+      "name": "Mauricinho Sarja ARA - Verde",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-ara-verde-mauara0017",
+      "oldSizes": [],
+      "newSizes": [
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17201",
+      "name": "Mauricinho Sarja ARA - Branco",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-ara-branco-mauara0022",
+      "oldSizes": [
+        "M",
+        "G"
+      ],
+      "newSizes": [
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17469",
+      "name": "Mauricinho Sarja Elastano - Branco",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-lct-elastano-branco-mausarjalct0001",
+      "oldSizes": [
+        "P"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17532",
+      "name": "Camiseta SUPIMA - Preto",
+      "url": "https://www.catalogopoa.com.br/camiseta-supima-xe-preto-supimaxe00044",
+      "oldSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17885",
+      "name": "Mauricinho Sarja - Branco",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-rl-branco-mausarjarl0005",
+      "oldSizes": [
+        "GG"
+      ],
+      "newSizes": [],
+      "availabilityState": "sold_out",
+      "evidence": "explicit-sold-out-message",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17882",
+      "name": "Mauricinho Sarja - Marrom",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-rl-marrom-mausarjarl0002",
+      "oldSizes": [
+        "P",
+        "M",
+        "G"
+      ],
+      "newSizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17881",
+      "name": "Mauricinho Sarja - Creme",
+      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-rl-creme-mausarjarl00001",
+      "oldSizes": [
+        "P",
+        "GG"
+      ],
+      "newSizes": [
+        "P",
+        "M"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17941",
+      "name": "Camiseta Texturizada - Off white",
+      "url": "https://www.catalogopoa.com.br/camiseta-texturizada-rl-off-white-textrloffw",
+      "oldSizes": [
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17938",
+      "name": "Camiseta Texturizada - Verde",
+      "url": "https://www.catalogopoa.com.br/camiseta-texturizada-rl-vermelho-copia-textrlverde",
+      "oldSizes": [
+        "M",
+        "GG"
+      ],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17723",
+      "name": "Mauricinho Linho - Cru",
+      "url": "https://www.catalogopoa.com.br/mauricinho-linho-xe-cru-bermlinhoxe0006",
+      "oldSizes": [
+        "M",
+        "GG"
+      ],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17726",
+      "name": "Mauricinho Linho - bege",
+      "url": "https://www.catalogopoa.com.br/mauricinho-linho-xe-bege-bermlinhoxe0009",
+      "oldSizes": [
+        "M",
+        "GG"
+      ],
+      "newSizes": [
+        "M",
+        "G"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    },
+    {
+      "id": "team-17939",
+      "name": "Camiseta Texturizada - Branco",
+      "url": "https://www.catalogopoa.com.br/camiseta-texturizada-rl-branco-textrlbra",
+      "oldSizes": [
+        "G",
+        "GG"
+      ],
+      "newSizes": [
+        "GG"
+      ],
+      "availabilityState": "available",
+      "evidence": "size-options",
+      "confirmedReads": 2
+    }
+  ]
+}
