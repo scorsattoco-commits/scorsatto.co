@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T18:56:43Z",
+  "generatedAt": "2026-12-30T00:50:03Z",
   "apply": true,
   "checked": 441,
-  "changed": 8,
+  "changed": 3,
   "succeeded": 441,
   "failureCount": 0,
   "failureRate": 0.0,
@@ -13,23 +13,9 @@
       "id": "scp-15839",
       "name": "Camiseta Supima - Preto",
       "url": "https://www.catalogopoa.com.br/camiseta-supima-rl-preto-supimarl00003",
-      "oldSizes": [
-        "GG"
-      ],
-      "newSizes": [],
-      "availabilityState": "sold_out",
-      "evidence": "explicit-sold-out-message",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17201",
-      "name": "Mauricinho Sarja ARA - Branco",
-      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-ara-branco-mauara0022",
-      "oldSizes": [
-        "M"
-      ],
+      "oldSizes": [],
       "newSizes": [
-        "P"
+        "GG"
       ],
       "availabilityState": "available",
       "evidence": "size-options",
@@ -39,36 +25,12 @@
       "id": "team-17400",
       "name": "Mauricinho de praia XE - Chumbo",
       "url": "https://www.catalogopoa.com.br/mauricinho-de-praia-xe-chumbo-tactelnacionalxe0005",
-      "oldSizes": [
+      "oldSizes": [],
+      "newSizes": [
         "GG"
       ],
-      "newSizes": [],
-      "availabilityState": "sold_out",
-      "evidence": "explicit-sold-out-message",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17198",
-      "name": "Mauricinho Sarja ARA - Creme",
-      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-ara-cre-mauara0019",
-      "oldSizes": [
-        "G"
-      ],
-      "newSizes": [],
-      "availabilityState": "sold_out",
-      "evidence": "explicit-sold-out-message",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17196",
-      "name": "Mauricinho Sarja ARA - Verde",
-      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-ara-verde-mauara0017",
-      "oldSizes": [
-        "M"
-      ],
-      "newSizes": [],
-      "availabilityState": "sold_out",
-      "evidence": "explicit-sold-out-message",
+      "availabilityState": "available",
+      "evidence": "size-options",
       "confirmedReads": 2
     },
     {
@@ -77,48 +39,12 @@
       "url": "https://www.catalogopoa.com.br/mauricinho-sarja-rl-preto-mausarjarl0006",
       "oldSizes": [
         "P",
-        "M",
-        "GG"
-      ],
-      "newSizes": [
-        "P",
         "M"
       ],
-      "availabilityState": "available",
-      "evidence": "size-options",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17882",
-      "name": "Mauricinho Sarja - Marrom",
-      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-rl-marrom-mausarjarl0002",
-      "oldSizes": [
+      "newSizes": [
         "P",
         "M",
-        "G",
         "GG"
-      ],
-      "newSizes": [
-        "P",
-        "M",
-        "G"
-      ],
-      "availabilityState": "available",
-      "evidence": "size-options",
-      "confirmedReads": 2
-    },
-    {
-      "id": "team-17880",
-      "name": "Mauricinho Sarja - Cinza",
-      "url": "https://www.catalogopoa.com.br/mauricinho-sarja-xe-cinza-mausarjaxe187697",
-      "oldSizes": [
-        "P",
-        "M",
-        "G"
-      ],
-      "newSizes": [
-        "P",
-        "M"
       ],
       "availabilityState": "available",
       "evidence": "size-options",
